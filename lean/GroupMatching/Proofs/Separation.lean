@@ -4,13 +4,17 @@ The formula of Theorem 1.2(b): on disjoint even cycles the indicator of an order
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Defs.Gadgets
-import GroupMatching.Proofs.NormalForm
-import GroupMatching.Proofs.Indicator
-import GroupMatching.Proofs.PrimePower
-import GroupMatching.Proofs.Algorithm
-import GroupMatching.Proofs.Classes
-import Mathlib
+module
+
+public import GroupMatching.Defs.Gadgets
+public import GroupMatching.Proofs.NormalForm
+public import GroupMatching.Proofs.Indicator
+public import GroupMatching.Proofs.PrimePower
+public import GroupMatching.Proofs.Algorithm
+public import GroupMatching.Proofs.Classes
+public import Mathlib
+
+@[expose] public section
 
 namespace GroupMatching
 

@@ -3,8 +3,12 @@
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Defs.Algebra
-import Mathlib
+module
+
+public import GroupMatching.Defs.Algebra
+public import Mathlib
+
+@[expose] public section
 
 namespace GroupMatching
 

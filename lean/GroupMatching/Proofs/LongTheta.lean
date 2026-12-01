@@ -3,9 +3,13 @@ Theta graphs with one more step on every path, for Remark 1.7 of the expanded ve
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Defs.Gadgets
-import GroupMatching.Proofs.Lemma32
-import GroupMatching.Proofs.BuiltGraph
+module
+
+public import GroupMatching.Defs.Gadgets
+public import GroupMatching.Proofs.Lemma32
+public import GroupMatching.Proofs.BuiltGraph
+
+@[expose] public section
 
 namespace GroupMatching
 

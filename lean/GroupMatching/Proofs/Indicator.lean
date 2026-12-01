@@ -7,9 +7,13 @@ The factorized indicator of an ordered product in a semidirect product `P ⋊ A`
 orthogonal system of characters of `A`, the indicator of "the ordered product of the chosen labels
 is `g`" is a sum of products of one-variable factors, with at most `e * |P| - 1` forced positions.
 -/
-import GroupMatching.Proofs.Augmentation
-import Mathlib.GroupTheory.SemidirectProduct
-import Mathlib.Algebra.BigOperators.Fin
+module
+
+public import GroupMatching.Proofs.Augmentation
+public import Mathlib.GroupTheory.SemidirectProduct
+public import Mathlib.Algebra.BigOperators.Fin
+
+@[expose] public section
 
 open MonoidAlgebra
 

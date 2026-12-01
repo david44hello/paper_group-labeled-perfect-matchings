@@ -3,12 +3,16 @@ Programs over a monoid and labelled disjoint even cycles have the same counts.
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Defs.Words
-import GroupMatching.Defs.Gadgets
-import GroupMatching.Defs.Algebra
-import GroupMatching.Proofs.Lemma32
-import GroupMatching.Proofs.BuiltGraph
-import GroupMatching.Proofs.CycleMatchings
+module
+
+public import GroupMatching.Defs.Words
+public import GroupMatching.Defs.Gadgets
+public import GroupMatching.Defs.Algebra
+public import GroupMatching.Proofs.Lemma32
+public import GroupMatching.Proofs.BuiltGraph
+public import GroupMatching.Proofs.CycleMatchings
+
+@[expose] public section
 
 namespace GroupMatching
 

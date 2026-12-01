@@ -3,7 +3,11 @@ Small finite groups and the group classes.
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Proofs.SmallGroupsSylow
+module
+
+public import GroupMatching.Proofs.SmallGroupsSylow
+
+@[expose] public section
 
 namespace GroupMatching
 

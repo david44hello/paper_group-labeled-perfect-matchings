@@ -4,9 +4,13 @@ four-group as kernel.
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Proofs.Complements
-import GroupMatching.Proofs.SmallGroupsOrder
-import GroupMatching.Proofs.ExampleGroupsNilpotent
+module
+
+public import GroupMatching.Proofs.Complements
+public import GroupMatching.Proofs.SmallGroupsOrder
+public import GroupMatching.Proofs.ExampleGroupsNilpotent
+
+@[expose] public section
 
 namespace GroupMatching
 

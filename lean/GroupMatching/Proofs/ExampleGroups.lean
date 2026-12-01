@@ -3,8 +3,12 @@ Extraspecial groups and projective special linear groups.
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Defs.Examples
-import GroupMatching.Proofs.Classes
+module
+
+public import GroupMatching.Defs.Examples
+public import GroupMatching.Proofs.Classes
+
+@[expose] public section
 
 namespace GroupMatching
 

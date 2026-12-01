@@ -3,7 +3,11 @@ The graph built from a positive 1-in-3 formula in the second half of Lemma 3.1.
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Defs.Algebra
+module
+
+public import GroupMatching.Defs.Algebra
+
+@[expose] public section
 
 namespace GroupMatching
 

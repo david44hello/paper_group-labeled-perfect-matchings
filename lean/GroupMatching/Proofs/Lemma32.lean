@@ -3,8 +3,12 @@ Lemma 3.2: the gadgets and the compilation of words, and the facts on O_10.
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Proofs.Compile
-import GroupMatching.Proofs.GadgetsValid
+module
+
+public import GroupMatching.Proofs.Compile
+public import GroupMatching.Proofs.GadgetsValid
+
+@[expose] public section
 
 namespace GroupMatching
 

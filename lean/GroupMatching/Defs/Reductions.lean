@@ -3,8 +3,12 @@ The words of the hardness reductions, written as the paper writes them.
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Defs.Words
-import GroupMatching.Defs.Algebra
+module
+
+public import GroupMatching.Defs.Words
+public import GroupMatching.Defs.Algebra
+
+@[expose] public section
 
 namespace GroupMatching
 

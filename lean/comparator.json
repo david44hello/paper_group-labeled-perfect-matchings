@@ -1,0 +1,22 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "theorem_names": [
+    "GroupMatching.thm_1_1_three_classes",
+    "GroupMatching.lem_3_3",
+    "GroupMatching.lem_2_1",
+    "GroupMatching.thm_1_1_IIa_formula",
+    "GroupMatching.thm_1_2_b_formula",
+    "GroupMatching.thm_1_3_a_formula",
+    "GroupMatching.thm_1_3_walls_exhaustive",
+    "GroupMatching.prop_5_3_section",
+    "GroupMatching.prop_5_3_odd_section",
+    "GroupMatching.prop_5_3_even_section"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

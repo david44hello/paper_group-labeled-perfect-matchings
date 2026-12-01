@@ -3,9 +3,13 @@ Lemma 5.1 (subquotients) and the counting formula of the prime-power algorithm.
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Defs.Pfaffian
-import GroupMatching.Proofs.Algorithm
-import Mathlib
+module
+
+public import GroupMatching.Defs.Pfaffian
+public import GroupMatching.Proofs.Algorithm
+public import Mathlib
+
+@[expose] public section
 
 namespace GroupMatching
 

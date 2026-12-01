@@ -3,8 +3,12 @@ Componentwise choices of perfect matchings in graphs of degree at most two.
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Proofs.AbelianFormulaPairings
-import GroupMatching.Defs.Algebra
+module
+
+public import GroupMatching.Proofs.AbelianFormulaPairings
+public import GroupMatching.Defs.Algebra
+
+@[expose] public section
 
 namespace GroupMatching
 namespace DegreeTwo

@@ -4,9 +4,13 @@ two active primes, and the commutator facts used by the reductions.
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Defs.Groups
-import GroupMatching.Proofs.Sections
-import Mathlib.GroupTheory.SchurZassenhaus
+module
+
+public import GroupMatching.Defs.Groups
+public import GroupMatching.Proofs.Sections
+public import Mathlib.GroupTheory.SchurZassenhaus
+
+@[expose] public section
 
 namespace GroupMatching
 

@@ -1,0 +1,175 @@
+version: v0.4
+project:
+  name: Exact and Modular Counting Dichotomies for Group-Labeled Perfect Matchings
+  description: >-
+    For a finite group Gamma and a simple graph G with ordered edges weighted by elements of Gamma,
+    let #M_g(G) denote the number of perfect matchings of G whose ordered edge-weight product equals
+    g. This formalization proves in Lean 4 the core group classification and counting reduction
+    identities underlying Theorems 1.1, 1.2, and 1.3 of the paper: the three-class split of finite
+    groups (Abelian, C_p with normal Sylow p-subgroup and abelian quotient, and Class III outside all
+    C_p) with two active primes for every Class III group (Lemma 3.3); the Galois-ring / finite-field
+    factorized indicator and prime-power Hafnian reduction for Class II(a) (Lemma 2.1, Theorem
+    1.1(II)(a)); the semidirect-product and Q_4 reduction identities of Theorems 1.2(b) and 1.3(a)
+    plus the exact wall exhaustiveness of Theorem 1.3; and the non-nilpotent and non-solvable section
+    reductions of Proposition 5.3 (with the even-prime non-solvable case taking the published
+    Feit-Thompson odd-order theorem as an explicit Prop hypothesis FeitThompson, and zero custom
+    axioms). Complexity/hardness statements, planarity/genus/treewidth statements, Kasteleyn's
+    theorem, and two intermediate paper proof steps (noted in scope) are NOT formalized in Lean.
+  authors:
+  - Dave Goel
+  license: Apache-2.0
+  responsible_maintainers:
+  - Dave Goel
+classification:
+  arxiv:
+  - cs.CC
+  - math.CO
+  - math.GR
+  msc2020:
+  - 05C70
+  - 68Q17
+  - 20D10
+  - 05A15
+sources:
+- title: Exact and Modular Counting Dichotomies for Group-Labeled Perfect Matchings
+  authors:
+  - Dave Goel
+  id: 10.5281/zenodo.24727175
+  type: paper
+  location: https://doi.org/10.5281/zenodo.24727175
+  relationship: formalizes
+- title: 'Expanded Version of "Exact and Modular Counting Dichotomies for Group-Labeled Perfect Matchings"'
+  authors:
+  - Dave Goel
+  id: 10.5281/zenodo.24727050
+  type: paper
+  location: https://doi.org/10.5281/zenodo.24727050
+  relationship: background
+status:
+  scope: >-
+    Formalizes the core group classification and algebraic/combinatorial counting reduction
+    identities of the paper in Lean 4.35.0 (110 proved declarations in GroupMatching.Paper.Statements,
+    zero sorry anywhere in the library, zero custom axioms; all 110 declarations depend strictly on
+    Lean's three standard axioms propext, Classical.choice, and Quot.sound, with two external
+    mathematical premises carried explicitly as Prop hypotheses rather than axioms). The self-contained
+    Mathlib-only Palomar challenge (RegistryChallenge.lean) compares 10 headline declarations:
+    thm_1_1_three_classes, lem_3_3, lem_2_1, thm_1_1_IIa_formula, thm_1_2_b_formula,
+    thm_1_3_a_formula, thm_1_3_walls_exhaustive, prop_5_3_section, prop_5_3_odd_section, and
+    prop_5_3_even_section. Explicit assumptions: prop_5_3_even_section takes the published
+    Feit-Thompson odd-order theorem (W. Feit and J. G. Thompson, Pacific J. Math. 13 (1963), p. 775)
+    as an explicit Prop hypothesis FeitThompson; elsewhere in Statements.lean (outside the 10
+    compared Palomar targets), sec_2_pfaffian takes an explicit Pfaffian orientation hypothesis
+    IsPfaffianOrientationFor. Explicitly NOT formalized in Lean: all computational complexity,
+    running-time, operation-count, query, and #P/Mod_l P-hardness claims (20 rows of CLAIM_MAP.tsv),
+    planarity/genus/treewidth claims and Kasteleyn's theorem / Galluccio-Loebl surface identities
+    (3 rows), Suzuki groups (1 row), and two intermediate proof steps recorded as not proved yet in
+    CLAIM_MAP.tsv (Proposition 5.3(b) via minimal simple subquotients/five families, where Lean uses
+    Frobenius's normal p-complement theorem instead, and the Section 5.1 edge-subdivision absorption
+    identity). Posted v2.53 editions: Focused 24-page PDF (10.5281/zenodo.24727175, concept
+    10.5281/zenodo.24677025, Hexagon 2611.01450, PDF MD5 cd7409d6ec194842b17dfa1b0b3f34e1) and
+    Expanded 44-page PDF (10.5281/zenodo.24727050, concept 10.5281/zenodo.24677022, Hexagon
+    2611.01449, PDF MD5 60b4894358b9e5bade6f000b8316be07).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    tool_setup: AI agents wrote Lean and carried out machine checks under the author's direction.
+fidelity:
+  divergences: >-
+    Lean formalizes this paper in part, covering the mathematical group classification and counting
+    reduction identities named in the Page-1 footnote while omitting complexity/hardness bounds and
+    topological graph embeddings (planarity, outerplanarity, genus, treewidth). One compared target
+    (prop_5_3_even_section) takes the Feit-Thompson odd-order theorem as an explicit Prop hypothesis
+    FeitThompson (never an axiom). Two internal proof routes differ from the printed paper while
+    proving the same statements: Proposition 5.3 uses Frobenius's normal p-complement theorem rather
+    than minimal simple subquotients and the five families, and Lemma 3.3 uses Burnside's transfer
+    theorem rather than Frobenius's theorem.
+review:
+  status: agent-reviewed
+  reviewers:
+  - Google Gemini
+  notes: >-
+    Independent verification matched all compared declarations against both posted v2.53 Zenodo
+    PDFs (Focused 10.5281/zenodo.24727175 MD5 cd7409d6ec194842b17dfa1b0b3f34e1, Expanded
+    10.5281/zenodo.24727050 MD5 60b4894358b9e5bade6f000b8316be07), cold-built the Lean 4.35.0
+    module-mode library (110/110 declarations), verified the 110-target paper comparator and the
+    10-target Palomar registry comparator (standard, nanoda 0.4.32, 6-kernel paranoid, and negative
+    changed-definition control), and verified whole-library kernel replay on the underlying v2.51
+    tree.
+alignment:
+  namespace: GroupMatching
+  statements:
+  - source: Theorem 1.1 three-class group partition (Focused p. 3; Expanded p. 4)
+    lean: GroupMatching.thm_1_1_three_classes
+    module: RegistryChallenge
+    status: proved
+    note: Every finite group lies in exactly one of Class I (abelian), Class II (non-abelian in
+      C_p for a unique prime p), or Class III (outside all C_p).
+  - source: Lemma 3.3 (Two active primes; Focused p. 14; Expanded p. 16)
+    lean: GroupMatching.lem_3_3
+    module: RegistryChallenge
+    status: proved
+    note: Every finite group outside all C_p has at least two distinct active primes p_1 != p_2.
+  - source: Lemma 2.1 (Galois-ring nilpotent factorized indicator; Focused p. 7; Expanded p. 10)
+    lean: GroupMatching.lem_2_1
+    module: RegistryChallenge
+    status: proved
+    note: >-
+      Factorized indicator expansion over a finite local commutative ring R of characteristic p^e
+      (with |R| = p^(e*s) and maximal ideal (p)) for every finite group Gamma in C_p via nilpotency
+      of the augmentation ideal.
+  - source: Theorem 1.1(II)(a) counting reduction identity (Focused pp. 3, 8; Expanded pp. 4, 11)
+    lean: GroupMatching.thm_1_1_IIa_formula
+    module: RegistryChallenge
+    status: proved
+    note: >-
+      Prime-power reduction identity expressing (matchCount G w g : R) via scalar Hafnians over any
+      commutative ring R (in particular the characteristic-p^e Galois ring of Lemma 2.1) for Gamma
+      in C_p.
+  - source: Theorem 1.2(b) reduction identity (Focused pp. 4, 15; Expanded pp. 4, 17)
+    lean: GroupMatching.thm_1_2_b_formula
+    module: RegistryChallenge
+    status: proved
+    note: >-
+      Reduction identity for semidirect products P rtimes Q where P is a normal p-subgroup (p odd)
+      and Q is a 2-group of nilpotency class <= 2 with |Z(Q)| = 2, reducing the matching indicator
+      on disjoint even cycles over a finite field of characteristic p to signed F_2-quadratic phase
+      functions (Quad2 k).
+  - source: Theorem 1.3(a) Q_4 reduction identity (Focused pp. 4, 17; Expanded pp. 4, 20)
+    lean: GroupMatching.thm_1_3_a_formula
+    module: RegistryChallenge
+    status: proved
+    note: Exact integer counting reduction identity for finite groups in Q_4 (2-groups of nilpotency
+      class <= 2 and exponent <= 4).
+  - source: Theorem 1.3 exact-counting wall exhaustiveness (Focused pp. 4, 19-20; Expanded pp. 4, 21-22)
+    lean: GroupMatching.thm_1_3_walls_exhaustive
+    module: RegistryChallenge
+    status: proved
+    note: >-
+      Classifies every finite nilpotent non-abelian group outside Q_4 into the three nilpotent
+      intractability walls (central odd-prime-order commutator, central order-2 commutator with an
+      element of order 8 or odd prime, or nested central commutator of order 2; non-nilpotent
+      groups are covered by prop_5_3_section).
+  - source: Proposition 5.3 non-nilpotent section existence (Focused p. 17; Expanded p. 20)
+    lean: GroupMatching.prop_5_3_section
+    module: RegistryChallenge
+    status: proved
+    note: Every non-nilpotent finite group admits a fixed-point-free section at some prime.
+  - source: Proposition 5.3 odd-prime non-solvable section (Focused p. 17; Expanded p. 20)
+    lean: GroupMatching.prop_5_3_odd_section
+    module: RegistryChallenge
+    status: proved
+    note: Every non-solvable finite group admits a fixed-point-free section at some odd prime.
+  - source: Proposition 5.3 even-prime non-solvable section (Focused p. 17; Expanded p. 20)
+    lean: GroupMatching.prop_5_3_even_section
+    module: RegistryChallenge
+    status: proved
+    note: >-
+      Proved conditional on explicit Prop hypothesis FeitThompson (Feit-Thompson 1963 odd-order
+      theorem; never an axiom): every non-solvable finite group admits a fixed-point-free section
+      at prime 2.

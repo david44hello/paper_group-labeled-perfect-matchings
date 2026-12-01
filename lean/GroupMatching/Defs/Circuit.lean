@@ -3,7 +3,11 @@ Circuits of NOT and AND gates and their translation into positive 1-in-3 clauses
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 namespace GroupMatching
 

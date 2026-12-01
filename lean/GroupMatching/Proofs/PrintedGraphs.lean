@@ -3,10 +3,14 @@ Theorem 1.3(c) and Subcase II-B on the graphs of Lemma 3.2.
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Proofs.Lemma32
-import GroupMatching.Proofs.BuiltGraph
-import GroupMatching.Defs.Reductions
-import Mathlib
+module
+
+public import GroupMatching.Proofs.Lemma32
+public import GroupMatching.Proofs.BuiltGraph
+public import GroupMatching.Defs.Reductions
+public import Mathlib
+
+@[expose] public section
 
 namespace GroupMatching
 

@@ -3,7 +3,11 @@ Character orthogonality and counts of perfect matchings with a prescribed produc
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Proofs.AbelianFormula
+module
+
+public import GroupMatching.Proofs.AbelianFormula
+
+@[expose] public section
 
 namespace GroupMatching
 

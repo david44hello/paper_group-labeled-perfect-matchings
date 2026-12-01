@@ -3,7 +3,11 @@ Products of abelian labels and the single-edge Pfaffian orientation.
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Defs.Pfaffian
+module
+
+public import GroupMatching.Defs.Pfaffian
+
+@[expose] public section
 
 namespace GroupMatching
 

@@ -3,10 +3,14 @@ The word identities of Proposition 5.3, of the three nilpotent cases and of Theo
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Proofs.WordSums
-import GroupMatching.Proofs.Cyclotomic
-import GroupMatching.Proofs.Elements
-import Mathlib
+module
+
+public import GroupMatching.Proofs.WordSums
+public import GroupMatching.Proofs.Cyclotomic
+public import GroupMatching.Proofs.Elements
+public import Mathlib
+
+@[expose] public section
 
 namespace GroupMatching
 

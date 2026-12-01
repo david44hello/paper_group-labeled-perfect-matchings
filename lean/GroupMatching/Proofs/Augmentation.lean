@@ -5,13 +5,17 @@ Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LI
 The augmentation ideal of the group algebra of a finite `p`-group is nilpotent whenever `p` is
 nilpotent in the coefficient ring: every product of `e * |G|` elements of augmentation zero vanishes.
 -/
-import Mathlib.Algebra.MonoidAlgebra.Basic
-import Mathlib.Algebra.MonoidAlgebra.MapDomain
-import Mathlib.Algebra.CharP.Lemmas
-import Mathlib.Algebra.Polynomial.AlgebraMap
-import Mathlib.Algebra.Ring.GeomSum
-import Mathlib.GroupTheory.PGroup
-import Mathlib.GroupTheory.Perm.Cycle.Type
+module
+
+public import Mathlib.Algebra.MonoidAlgebra.Basic
+public import Mathlib.Algebra.MonoidAlgebra.MapDomain
+public import Mathlib.Algebra.CharP.Lemmas
+public import Mathlib.Algebra.Polynomial.AlgebraMap
+public import Mathlib.Algebra.Ring.GeomSum
+public import Mathlib.GroupTheory.PGroup
+public import Mathlib.GroupTheory.Perm.Cycle.Type
+
+@[expose] public section
 
 open MonoidAlgebra
 

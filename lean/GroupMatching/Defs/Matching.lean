@@ -3,7 +3,11 @@ Edge-ordered graphs, perfect matchings, ordered products and weighted matching s
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 namespace GroupMatching
 

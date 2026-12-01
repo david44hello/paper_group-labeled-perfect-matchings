@@ -6,63 +6,69 @@ what is stated here is the mathematics under them.
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Defs.Words
-import GroupMatching.Defs.Gadgets
-import GroupMatching.Defs.Algebra
-import GroupMatching.Defs.Reductions
-import GroupMatching.Defs.Groups
-import GroupMatching.Defs.Circuit
-import GroupMatching.Defs.Pfaffian
-import GroupMatching.Defs.Examples
-import GroupMatching.Defs.ClauseGraph
-import GroupMatching.Defs.GraphSum
-import GroupMatching.Defs.CycleProgram
-import GroupMatching.Proofs.Algorithm
-import GroupMatching.Proofs.Sections
-import GroupMatching.Proofs.Lemma32
-import GroupMatching.Proofs.Classes
-import GroupMatching.Proofs.Gauss
-import GroupMatching.Proofs.WordSums
-import GroupMatching.Proofs.Cyclotomic
-import GroupMatching.Proofs.Counting
-import GroupMatching.Proofs.CircuitClauses
-import GroupMatching.Proofs.CycleMatchings
-import GroupMatching.Proofs.BuiltGraph
-import GroupMatching.Proofs.ClassTwo
-import GroupMatching.Proofs.Elements
-import GroupMatching.Proofs.Separation
-import GroupMatching.Proofs.ClauseGraphCount
-import GroupMatching.Proofs.AbelianFormula
-import GroupMatching.Proofs.ExampleGroups
-import GroupMatching.Proofs.SmallGroups
-import GroupMatching.Proofs.SmallGroupsExamples
-import GroupMatching.Proofs.AbelianFormulaCharacters
-import GroupMatching.Proofs.ExampleGroupsHeisenberg
-import GroupMatching.Proofs.ExampleGroupsMatrices
-import GroupMatching.Proofs.Identities
-import GroupMatching.Proofs.Walls
-import GroupMatching.Proofs.TwoSections
-import GroupMatching.Proofs.SmallGroupsProducts
-import GroupMatching.Proofs.SmallGroupsDihedral
-import GroupMatching.Proofs.ExampleGroupsExtraspecial
-import GroupMatching.Proofs.ExampleGroupsSymmetric
-import GroupMatching.Proofs.ExampleGroupsProducts
-import GroupMatching.Proofs.ExampleGroupsNilpotent
-import GroupMatching.Proofs.ExampleGroupsAction
-import GroupMatching.Proofs.ExampleGroupsOrder
-import GroupMatching.Proofs.SmallGroupsMinimum
-import GroupMatching.Proofs.SmallGroupsOrder
-import GroupMatching.Proofs.SmallGroupsLinear
-import GroupMatching.Proofs.SmallGroupsRadical
-import GroupMatching.Proofs.AbelianFormulaPfaffian
-import GroupMatching.Proofs.AbelianFormulaDegreeTwo
-import GroupMatching.Proofs.PrintedGraphs
-import GroupMatching.Proofs.AppendedGraph
-import GroupMatching.Proofs.CountProgram
-import GroupMatching.Proofs.Complements
-import GroupMatching.Proofs.ThirdGroup
-import GroupMatching.Proofs.Programs
-import GroupMatching.Proofs.LongTheta
+module
+
+public import GroupMatching.Defs.Words
+public import GroupMatching.Defs.Gadgets
+public import GroupMatching.Defs.Algebra
+public import GroupMatching.Defs.Reductions
+public import GroupMatching.Defs.Groups
+public import GroupMatching.Defs.Circuit
+public import GroupMatching.Defs.Pfaffian
+public import GroupMatching.Defs.Examples
+public import GroupMatching.Defs.ClauseGraph
+public import GroupMatching.Defs.GraphSum
+public import GroupMatching.Defs.CycleProgram
+public import GroupMatching.Proofs.Algorithm
+public import GroupMatching.Proofs.Sections
+public import GroupMatching.Proofs.Lemma32
+public import GroupMatching.Proofs.Classes
+public import GroupMatching.Proofs.Gauss
+public import GroupMatching.Proofs.WordSums
+public import GroupMatching.Proofs.Cyclotomic
+public import GroupMatching.Proofs.Counting
+public import GroupMatching.Proofs.CircuitClauses
+public import GroupMatching.Proofs.CycleMatchings
+public import GroupMatching.Proofs.BuiltGraph
+public import GroupMatching.Proofs.ClassTwo
+public import GroupMatching.Proofs.Elements
+public import GroupMatching.Proofs.Separation
+public import GroupMatching.Proofs.ClauseGraphCount
+public import GroupMatching.Proofs.AbelianFormula
+public import GroupMatching.Proofs.ExampleGroups
+public import GroupMatching.Proofs.SmallGroups
+public import GroupMatching.Proofs.SmallGroupsExamples
+public import GroupMatching.Proofs.AbelianFormulaCharacters
+public import GroupMatching.Proofs.ExampleGroupsHeisenberg
+public import GroupMatching.Proofs.ExampleGroupsMatrices
+public import GroupMatching.Proofs.Identities
+public import GroupMatching.Proofs.Walls
+public import GroupMatching.Proofs.TwoSections
+public import GroupMatching.Proofs.SmallGroupsProducts
+public import GroupMatching.Proofs.SmallGroupsDihedral
+public import GroupMatching.Proofs.ExampleGroupsExtraspecial
+public import GroupMatching.Proofs.ExampleGroupsSymmetric
+public import GroupMatching.Proofs.ExampleGroupsProducts
+public import GroupMatching.Proofs.ExampleGroupsNilpotent
+public import GroupMatching.Proofs.ExampleGroupsAction
+public import GroupMatching.Proofs.ExampleGroupsOrder
+public import GroupMatching.Proofs.SmallGroupsMinimum
+public import GroupMatching.Proofs.SmallGroupsOrder
+public import GroupMatching.Proofs.SmallGroupsLinear
+public import GroupMatching.Proofs.SmallGroupsRadical
+public import GroupMatching.Proofs.AbelianFormulaPfaffian
+public import GroupMatching.Proofs.AbelianFormulaDegreeTwo
+public import GroupMatching.Proofs.PrintedGraphs
+public import GroupMatching.Proofs.AppendedGraph
+public import GroupMatching.Proofs.CountProgram
+public import GroupMatching.Proofs.Complements
+public import GroupMatching.Proofs.ThirdGroup
+public import GroupMatching.Proofs.Programs
+public import GroupMatching.Proofs.LongTheta
+
+@[expose] public section
+
+set_option backward.proofsInPublic true
 
 namespace GroupMatching
 

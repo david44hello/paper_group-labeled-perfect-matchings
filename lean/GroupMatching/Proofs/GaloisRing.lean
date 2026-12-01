@@ -6,15 +6,19 @@ For a finite abelian group `A` of order prime to `p` and any `e > 0` there is a 
 of characteristic `p ^ e` and order `p ^ (e * s)` which carries an orthogonal system of characters
 of `A`: the ring `(ℤ/p^e)[X]/(f)`, where `f` lifts the minimal polynomial of a root of unity.
 -/
-import GroupMatching.Proofs.Indicator
-import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-import Mathlib.RingTheory.AdjoinRoot
-import Mathlib.RingTheory.Polynomial.Basic
-import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
-import Mathlib.GroupTheory.FiniteAbelian.Duality
-import Mathlib.Algebra.CharP.Algebra
-import Mathlib.NumberTheory.Basic
-import Mathlib.RingTheory.IntegralDomain
+module
+
+public import GroupMatching.Proofs.Indicator
+public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+public import Mathlib.RingTheory.AdjoinRoot
+public import Mathlib.RingTheory.Polynomial.Basic
+public import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
+public import Mathlib.GroupTheory.FiniteAbelian.Duality
+public import Mathlib.Algebra.CharP.Algebra
+public import Mathlib.NumberTheory.Basic
+public import Mathlib.RingTheory.IntegralDomain
+
+@[expose] public section
 
 open Polynomial
 

@@ -3,8 +3,12 @@ Small finite groups and the group classes.
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Proofs.SmallGroupsSylow
-import GroupMatching.Proofs.SmallGroupsDihedral
+module
+
+public import GroupMatching.Proofs.SmallGroupsSylow
+public import GroupMatching.Proofs.SmallGroupsDihedral
+
+@[expose] public section
 
 namespace GroupMatching
 

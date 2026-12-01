@@ -4,7 +4,11 @@ assignments of its variables, and the ordered product is the value of the word.
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Defs.Words
+module
+
+public import GroupMatching.Defs.Words
+
+@[expose] public section
 
 namespace GroupMatching
 

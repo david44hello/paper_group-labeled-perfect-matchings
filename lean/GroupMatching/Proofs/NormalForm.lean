@@ -3,8 +3,12 @@ Coordinates for a central extension of an elementary abelian 2-group, and sums o
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Proofs.ClassTwo
-import Mathlib
+module
+
+public import GroupMatching.Proofs.ClassTwo
+public import Mathlib
+
+@[expose] public section
 
 namespace GroupMatching
 

@@ -3,7 +3,11 @@ The degree-two decomposition into forced edges and independent binary choices.
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Proofs.AbelianFormulaComponents
+module
+
+public import GroupMatching.Proofs.AbelianFormulaComponents
+
+@[expose] public section
 
 namespace GroupMatching
 namespace DegreeTwo

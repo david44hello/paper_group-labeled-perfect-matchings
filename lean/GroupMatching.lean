@@ -3,16 +3,18 @@ The library: definitions and the statements of the paper's claims with their pro
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Defs.Matching
-import GroupMatching.Defs.Groups
-import GroupMatching.Defs.Words
-import GroupMatching.Defs.Gadgets
-import GroupMatching.Defs.Algebra
-import GroupMatching.Defs.Reductions
-import GroupMatching.Defs.Circuit
-import GroupMatching.Defs.Pfaffian
-import GroupMatching.Defs.Examples
-import GroupMatching.Defs.ClauseGraph
-import GroupMatching.Defs.GraphSum
-import GroupMatching.Defs.CycleProgram
-import GroupMatching.Paper.Statements
+module
+
+public import GroupMatching.Defs.Matching
+public import GroupMatching.Defs.Groups
+public import GroupMatching.Defs.Words
+public import GroupMatching.Defs.Gadgets
+public import GroupMatching.Defs.Algebra
+public import GroupMatching.Defs.Reductions
+public import GroupMatching.Defs.Circuit
+public import GroupMatching.Defs.Pfaffian
+public import GroupMatching.Defs.Examples
+public import GroupMatching.Defs.ClauseGraph
+public import GroupMatching.Defs.GraphSum
+public import GroupMatching.Defs.CycleProgram
+public import GroupMatching.Paper.Statements

@@ -4,8 +4,12 @@ Frobenius's normal p-complement theorem.
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Defs.Algebra
-import GroupMatching.Proofs.Frobenius
+module
+
+public import GroupMatching.Defs.Algebra
+public import GroupMatching.Proofs.Frobenius
+
+@[expose] public section
 
 namespace GroupMatching
 

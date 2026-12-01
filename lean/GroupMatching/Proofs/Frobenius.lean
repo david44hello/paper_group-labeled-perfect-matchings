@@ -7,11 +7,15 @@ a `p`-subgroup centralizes it, then the group has a normal `p`-complement.
 The proof controls fusion in a Sylow `p`-subgroup by induction on the index of the subgroup moved,
 and then applies the focal subgroup theorem.
 -/
-import Mathlib.GroupTheory.Focal
-import Mathlib.GroupTheory.Sylow
-import Mathlib.GroupTheory.Nilpotent
-import Mathlib.GroupTheory.Solvable
-import Mathlib.GroupTheory.Abelianization.Finite
+module
+
+public import Mathlib.GroupTheory.Focal
+public import Mathlib.GroupTheory.Sylow
+public import Mathlib.GroupTheory.Nilpotent
+public import Mathlib.GroupTheory.Solvable
+public import Mathlib.GroupTheory.Abelianization.Finite
+
+@[expose] public section
 
 open Subgroup
 open scoped Pointwise commutatorElement

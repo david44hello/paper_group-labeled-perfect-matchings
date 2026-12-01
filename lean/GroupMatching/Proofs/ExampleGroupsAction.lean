@@ -3,8 +3,12 @@ Faithful actions of the two-group complement on the odd normal subgroup.
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Proofs.Classes
-import GroupMatching.Defs.Examples
+module
+
+public import GroupMatching.Proofs.Classes
+public import GroupMatching.Defs.Examples
+
+@[expose] public section
 
 namespace GroupMatching
 

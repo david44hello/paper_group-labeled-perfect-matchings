@@ -3,10 +3,14 @@ Theorem 1.3(a), abelian labels on disjoint cycles, and the size bound in the pro
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Proofs.CycleMatchings
-import GroupMatching.Defs.CycleProgram
-import GroupMatching.Defs.Algebra
-import Mathlib
+module
+
+public import GroupMatching.Proofs.CycleMatchings
+public import GroupMatching.Defs.CycleProgram
+public import GroupMatching.Defs.Algebra
+public import Mathlib
+
+@[expose] public section
 
 namespace GroupMatching
 

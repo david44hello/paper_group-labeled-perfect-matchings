@@ -3,7 +3,11 @@ Canonical ordered pairings for perfect matchings.
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Defs.Pfaffian
+module
+
+public import GroupMatching.Defs.Pfaffian
+
+@[expose] public section
 
 namespace GroupMatching
 namespace PairingCount
@@ -76,10 +80,10 @@ noncomputable def matchedVertices {G : OEGraph V E} {M : Finset E} (hM : G.IsPer
 
 variable {k : ℕ}
 
-private def posEquiv (k : ℕ) : Fin k × Fin 2 ≃ Fin (2*k) :=
+def posEquiv (k : ℕ) : Fin k × Fin 2 ≃ Fin (2*k) :=
   finProdFinEquiv.trans (finCongr (Nat.mul_comm k 2))
 
-private def pos (i : Fin k) (j : Fin 2) := posEquiv k (i,j)
+def pos (i : Fin k) (j : Fin 2) := posEquiv k (i,j)
 
 @[simp] private theorem pos_zero (i : Fin k) : pos i 0 = ⟨2*i.val, by omega⟩ := by
   apply Fin.ext

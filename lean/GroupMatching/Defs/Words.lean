@@ -3,7 +3,11 @@ Words in variables with finitely many values, gadgets, and the graph built from 
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Defs.Matching
+module
+
+public import GroupMatching.Defs.Matching
+
+@[expose] public section
 
 namespace GroupMatching
 

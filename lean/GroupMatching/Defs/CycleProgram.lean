@@ -3,7 +3,11 @@ The count-vector program of Theorem 1.3(a) for abelian labels on disjoint cycles
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 namespace GroupMatching
 

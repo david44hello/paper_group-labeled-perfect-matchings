@@ -4,11 +4,15 @@ the weighted matching sum identity and the lift used on surfaces.
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Defs.Groups
-import GroupMatching.Defs.Algebra
-import GroupMatching.Proofs.GaloisRing
-import GroupMatching.Proofs.PrimePower
-import Mathlib.GroupTheory.SchurZassenhaus
+module
+
+public import GroupMatching.Defs.Groups
+public import GroupMatching.Defs.Algebra
+public import GroupMatching.Proofs.GaloisRing
+public import GroupMatching.Proofs.PrimePower
+public import Mathlib.GroupTheory.SchurZassenhaus
+
+@[expose] public section
 
 namespace GroupMatching
 

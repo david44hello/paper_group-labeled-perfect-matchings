@@ -3,9 +3,13 @@ The quaternionic and dihedral semidirect products of order 72.
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Proofs.ExampleGroupsAction
-import GroupMatching.Proofs.ExampleGroupsExtraspecial
-import GroupMatching.Proofs.ExampleGroupsMatrices
+module
+
+public import GroupMatching.Proofs.ExampleGroupsAction
+public import GroupMatching.Proofs.ExampleGroupsExtraspecial
+public import GroupMatching.Proofs.ExampleGroupsMatrices
+
+@[expose] public section
 
 namespace GroupMatching
 

@@ -3,8 +3,12 @@ Counting in the cyclotomic quotient ring, and the identities of Subcase II-B.
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Proofs.WordSums
-import Mathlib
+module
+
+public import GroupMatching.Proofs.WordSums
+public import Mathlib
+
+@[expose] public section
 
 namespace GroupMatching
 

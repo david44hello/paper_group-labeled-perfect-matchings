@@ -3,7 +3,11 @@ Faithful two-dimensional representations over the field of three elements.
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Defs.Examples
+module
+
+public import GroupMatching.Defs.Examples
+
+@[expose] public section
 
 namespace GroupMatching
 

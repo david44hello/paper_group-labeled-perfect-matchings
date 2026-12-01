@@ -3,7 +3,11 @@ The Pfaffian expansion for a graph with a Pfaffian orientation.
 Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 -/
-import GroupMatching.Proofs.AbelianFormulaPairings
+module
+
+public import GroupMatching.Proofs.AbelianFormulaPairings
+
+@[expose] public section
 
 namespace GroupMatching
 namespace PairingCount
