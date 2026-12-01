@@ -59,6 +59,10 @@ import GroupMatching.Proofs.AbelianFormulaDegreeTwo
 import GroupMatching.Proofs.PrintedGraphs
 import GroupMatching.Proofs.AppendedGraph
 import GroupMatching.Proofs.CountProgram
+import GroupMatching.Proofs.Complements
+import GroupMatching.Proofs.ThirdGroup
+import GroupMatching.Proofs.Programs
+import GroupMatching.Proofs.LongTheta
 
 namespace GroupMatching
 
@@ -766,7 +770,7 @@ theorem sec_2_1_characters {Γ V E F : Type} [CommGroup Γ] [Fintype Γ] [Fintyp
   apply sec_2_1_characters_proved
   assumption
 
-/-- Sections 2.1 and 2.2, given a Kasteleyn orientation: `Pf(K(G; w)) = ε Haf(G; w)` over every
+/-- Sections 2.1 and 2.2, given a Pfaffian orientation: `Pf(K(G; w)) = ε Haf(G; w)` over every
 commutative ring. -/
 theorem sec_2_pfaffian {k : ℕ} {E R : Type} [Fintype E] [CommRing R]
     (G : OEGraph (Fin (2 * k)) E) (orient : E → ℤˣ) (ε : ℤˣ)
@@ -1028,5 +1032,84 @@ theorem sec_6_s4_surjective :
       (Equiv.swap (0 : Fin 4) 1 * Equiv.swap 1 2) ^ (bits 3).toNat *
       (Equiv.swap (0 : Fin 4) 1) ^ (bits 4).toNat) := by
   apply sec_6_s4_surjective_proved
+
+/-! ## Theorem 1.2: the two groups of order 24 -/
+
+/-- Theorem 1.2: `D_24` is a semidirect product of `Z_3` by `D_8`, and `Dic_6` one of `Z_3` by
+`Q_8`; neither action is faithful. (`DihedralGroup 12` has order 24 and `DihedralGroup 4` order 8;
+`QuaternionGroup 6` is `Dic_6` and `QuaternionGroup 2` is `Q_8`.) -/
+theorem thm_1_2_order_24_complements :
+    (∃ φ : DihedralGroup 4 →* MulAut (Multiplicative (ZMod 3)), ¬ Function.Injective φ ∧
+        Nonempty (DihedralGroup 12 ≃* Multiplicative (ZMod 3) ⋊[φ] DihedralGroup 4)) ∧
+      ∃ ψ : QuaternionGroup 2 →* MulAut (Multiplicative (ZMod 3)), ¬ Function.Injective ψ ∧
+        Nonempty (QuaternionGroup 6 ≃* Multiplicative (ZMod 3) ⋊[ψ] QuaternionGroup 2) := by
+  apply thm_1_2_order_24_complements_proved
+
+/-- Theorem 1.2: in the semidirect product description of `D_24` the kernel of the action of `D_8`
+is `Z_4`. -/
+theorem thm_1_2_order_24_kernel :
+    ∃ φ : DihedralGroup 4 →* MulAut (Multiplicative (ZMod 3)),
+      Nonempty (φ.ker ≃* Multiplicative (ZMod 4)) ∧
+      Nonempty (DihedralGroup 12 ≃* Multiplicative (ZMod 3) ⋊[φ] DihedralGroup 4) := by
+  apply thm_1_2_order_24_kernel_proved
+
+/-- Theorem 1.2: the third group. There is an action of `D_8` on `Z_3` with kernel `Z_2^2` whose
+semidirect product is also a semidirect product of `Z_6 × Z_2` by `Z_2`. That group is in Class III,
+is nilpotent-by-abelian, belongs to the family of the theorem with `p = 3`, and is isomorphic to
+neither `D_24` nor `Dic_6`, which are not isomorphic to each other. -/
+theorem thm_1_2_order_24_third :
+    (∃ φ : DihedralGroup 4 →* MulAut (Multiplicative (ZMod 3)),
+      Nonempty (φ.ker ≃* Multiplicative (ZMod 2 × ZMod 2)) ∧
+      (∃ θ : Multiplicative (ZMod 2) →* MulAut (Multiplicative (ZMod 6 × ZMod 2)),
+        Nonempty (Multiplicative (ZMod 3) ⋊[φ] DihedralGroup 4 ≃*
+          Multiplicative (ZMod 6 × ZMod 2) ⋊[θ] Multiplicative (ZMod 2))) ∧
+      OutsideAllCp (Multiplicative (ZMod 3) ⋊[φ] DihedralGroup 4) ∧
+      (∃ N : Subgroup (Multiplicative (ZMod 3) ⋊[φ] DihedralGroup 4),
+        N.Normal ∧ Group.IsNilpotent N ∧ commutator _ ≤ N) ∧
+      (∀ (Γ : Type) [Group Γ], Nonempty (Γ ≃* Multiplicative (ZMod 3) ⋊[φ] DihedralGroup 4) →
+        ∃ P Q : Subgroup Γ, P.Normal ∧ IsPGroup 3 P ∧ IsPGroup 2 Q ∧ ¬ IsAbelianGroup Q ∧
+          commutator Q ≤ Subgroup.center Q ∧ Nat.card (Subgroup.center Q) = 2 ∧
+          Subgroup.IsComplement' P Q) ∧
+      ¬ Nonempty (Multiplicative (ZMod 3) ⋊[φ] DihedralGroup 4 ≃* DihedralGroup 12) ∧
+      ¬ Nonempty (Multiplicative (ZMod 3) ⋊[φ] DihedralGroup 4 ≃* QuaternionGroup 6)) ∧
+    ¬ Nonempty (DihedralGroup 12 ≃* QuaternionGroup 6) := by
+  apply thm_1_2_order_24_third_proved
+
+/-! ## Programs and disjoint even cycles -/
+
+/-- Introduction and Discussion: on disjoint unions of even cycles the model is that of programs
+over `Γ`, words whose letters each read one Boolean variable. First half: every program has a
+2-regular bipartite graph with the same counts. Second half: every labelled disjoint union of even
+cycles, under every order of its edges, has a program with the same counts and one letter for each
+edge. -/
+theorem sec_1_programs {Γ : Type} [Monoid Γ] :
+    (∀ (ι : Type) [Fintype ι] [DecidableEq ι] (W : List (Letter ι (fun _ => 2) Γ)),
+        (∀ letter ∈ W, ¬ letter.IsConst) →
+        let G : ∀ _ : ι, Gadget 2 := fun j =>
+          thetaGadget 2 (max 1 (occurrences W j).length) (le_max_left _ _)
+        letI := Compile.edgeOrder G W
+        (∀ v : Compile.Vertex G W,
+            {e : Compile.Edge G W | v ∈ (Compile.graph G W).ends e}.ncard = 2) ∧
+          (Compile.graph G W).IsBipartite ∧
+          ∀ g : Γ, matchCount (Compile.graph G W) (Compile.label G W) g = wordCount W g) ∧
+      ∀ (k : ℕ) (len : Fin k → ℕ) (hlen : ∀ i, 2 ≤ len i) [LinearOrder (Cycles.Index len)]
+        (w : Cycles.Index len → Γ),
+        ∃ W : List (Letter (Fin k) (fun _ => 2) Γ), (∀ letter ∈ W, ¬ letter.IsConst) ∧
+          W.length = Fintype.card (Cycles.Index len) ∧
+          ∀ g : Γ, matchCount (Cycles.graph len hlen) w g = wordCount W g := by
+  apply sec_1_programs_proved
+
+/-! ## Remark 1.7 of the expanded version -/
+
+/-- Remark 1.7 (expanded version): a word compiles onto theta graphs whose paths have length
+`2d+3`, `d` the number of occurrences of the variable; the `t`-th occurrence sits on edge `2t+2`
+of the chosen path. The built graph is bipartite and has the same counts as the word. -/
+theorem rem_1_7_theta {ι : Type} [Fintype ι] [DecidableEq ι] {n : ι → ℕ} {Γ : Type} [Monoid Γ]
+    (W : List (Letter ι n Γ)) :
+    let G : ∀ j, Gadget (n j) := fun j => longThetaGadget (n j) (occurrences W j).length
+    letI := Compile.edgeOrder G W
+    (Compile.graph G W).IsBipartite ∧
+      ∀ g : Γ, matchCount (Compile.graph G W) (Compile.label G W) g = wordCount W g := by
+  apply rem_1_7_theta_proved
 
 end GroupMatching

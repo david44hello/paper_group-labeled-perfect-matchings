@@ -35,7 +35,7 @@ private theorem center_of_nonabelian_eight {G : Type} [Group G] [Finite G]
   exact ⟨Normal.quotient_commutative_iff_commutator_le.mp
     (IsPGroup.isMulCommutative_of_card_eq_prime_sq hcard), hz⟩
 
-private theorem family_of_equiv {G H : Type} [Group G] [Group H] [Finite H] (e : G ≃* H)
+theorem family_of_equiv {G H : Type} [Group G] [Group H] [Finite H] (e : G ≃* H)
     (h24 : Nat.card H = 24) (hroots : Nat.card {x : H // x ^ 3 = 1} = 3)
     (hout : OutsideAllCp H) :
     ∃ P Q : Subgroup G, P.Normal ∧ IsPGroup 3 P ∧ IsPGroup 2 Q ∧ ¬ IsAbelianGroup Q ∧

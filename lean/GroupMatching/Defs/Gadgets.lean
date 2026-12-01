@@ -71,6 +71,15 @@ def thetaGadget (p d : ℕ) (hd : 1 ≤ d) : Gadget p where
         omega }
   slot := fun t k => if h : 2 * t < 2 * d + 1 then some (k, ⟨2 * t, h⟩) else none
 
+/-- The theta graph with paths of length `2d+3`, whose private edges skip the first one: for
+`t < d` the `t`-th private edge of matching `k` is edge `2t+2` of path `k` (Remark 1.7 of the
+expanded version). -/
+def longThetaGadget (p d : ℕ) : Gadget p where
+  V := Theta.Vertex p (d + 1)
+  E := Theta.Edge p (d + 1)
+  graph := (thetaGadget p (d + 1) (Nat.le_add_left 1 d)).graph
+  slot := fun t k => if h : t < d then some (k, ⟨2 * t + 2, by omega⟩) else none
+
 /-! ### The fan-cycle `H_l`. Indices are `0, ..., l-1`; the paper's `v_l` is `v (l-1)`. -/
 
 namespace Fan

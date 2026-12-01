@@ -20,4 +20,14 @@ lake comparator --config=comparator.json --paranoid
 
 A successful run ends with `Your solution is okay!`.
 
+To compare with the independent checker nanoda 0.4.32 as well
+([nanoda_lib](https://github.com/ammkrn/nanoda_lib), built with `cargo build --release`), add this
+entry to `$work/comparator.json` and run `lake comparator --config=comparator.json` (standard mode):
+
+```json
+"external_kernels": { "nanoda": ["/absolute/path/to/nanoda_bin"] }
+```
+
+That run also prints `nanoda kernel accepts the solution`.
+
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see [LICENSE](../LICENSE).

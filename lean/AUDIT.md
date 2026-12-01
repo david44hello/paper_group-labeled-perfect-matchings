@@ -90,7 +90,11 @@ Written by `scripts/audit.py` from Lean's answers to `#print axioms`.
 | five bits cover S_4 | Section 6 | PROVED | `GroupMatching.sec_6_s4_surjective` |
 | F_p[G]/rad commutative exactly for C_p | Introduction | PROVED | `GroupMatching.sec_1_cp_radical` |
 | D_24 and Dic_6: Class III and in the family | Theorem 1.2 | PROVED | `GroupMatching.ex_order_24_class_III`, `GroupMatching.ex_order_24_family` |
-| D_24 is a semidirect product of Z_3 by D_8, Dic_6 of Z_3 by Q_8, the actions not faithful | Theorem 1.2 | not proved yet | none |
+| D_24 is a semidirect product of Z_3 by D_8, Dic_6 of Z_3 by Q_8, the actions not faithful | Theorem 1.2 | PROVED | `GroupMatching.thm_1_2_order_24_complements` |
+| in D_24 = Z_3 : D_8 the kernel of the action is Z_4 | Theorem 1.2 | PROVED | `GroupMatching.thm_1_2_order_24_kernel` |
+| (Z_6 x Z_2) : Z_2 = Z_3 : D_8 with kernel Z_2^2: Class III, nilpotent-by-abelian, in the family, a third group | Theorem 1.2 | PROVED | `GroupMatching.thm_1_2_order_24_third` |
+| forced path edges move into an even cycle by subdividing one edge | Section 5.1 | not proved yet | none |
+| S_3 mod 2 is parity-P-hard, so S_3 mod 5 is the smallest case left open | Discussion | not formalized: no computational complexity in Lean's library | none |
 | smallest Class III order is 24 | Theorem 1.1 | PROVED | `GroupMatching.ex_min_order_class_III` |
 | S_4 and S_3 x A_4 have sections at 2 and at 3 | Section 6 | PROVED | `GroupMatching.sec_6_two_sections` |
 | lower bound under the Exponential Time Hypothesis | Section 6 | not formalized: no computational complexity in Lean's library | none |
@@ -100,7 +104,7 @@ Written by `scripts/audit.py` from Lean's answers to `#print axioms`.
 | #P hardness | Proposition 5.3(a) | not formalized: no computational complexity in Lean's library | none |
 | Mod_l P hardness for non-solvable groups | Proposition 5.3(b) | not formalized: no computational complexity in Lean's library | none |
 | with a polygonal embedding the genus bounds improve to NC | Discussion | not formalized: no computational complexity in Lean's library | none |
-| on 2-regular outerplanar graphs the decision problem is program satisfiability | Introduction, Discussion | not proved yet | none |
+| on 2-regular outerplanar graphs the decision problem is program satisfiability | Introduction, Discussion | PROVED | `GroupMatching.sec_1_programs` |
 | deterministic polynomial time in the abelian-quotient case | Discussion | not formalized: no computational complexity in Lean's library | none |
-| list satisfiability compiles into theta graphs | Remark 1.7 (expanded version) | not proved yet | none |
+| list satisfiability compiles into theta graphs | Remark 1.7 (expanded version) | PROVED | `GroupMatching.rem_1_7_theta` |
 | deterministic NC^3 decision in the abelian-quotient case | Remark 1.7 (expanded version) | not formalized: no computational complexity in Lean's library | none |

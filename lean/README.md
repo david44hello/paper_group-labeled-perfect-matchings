@@ -8,9 +8,9 @@ Galluccio and Loebl, nor the program on tree decompositions), and the counting i
 reductions, on explicitly constructed graphs. The running-time and hardness statements
 themselves are not formalized, because Lean's library has no computational complexity.
 
-Every theorem in the folder uses only Lean's three standard axioms. Two of them take something as
-given: the section at the prime 2 of a non-solvable group takes the odd order theorem of Feit and
-Thompson, and the Pfaffian formula takes a Pfaffian orientation.
+The theorems are proved from Lean's three standard axioms. Two of them also assume something: the
+section at the prime 2 of a non-solvable group assumes the odd order theorem of Feit and Thompson,
+and the Pfaffian formula assumes a Pfaffian orientation.
 
 [WHAT_TO_READ.md](WHAT_TO_READ.md) says where to start and what exactly is and is not proved.
 
@@ -26,7 +26,7 @@ then run, in this folder:
 A successful run ends with:
 
 ```text
-Checked 105 Lean theorems: none uses an axiom beyond propext, Classical.choice and Quot.sound.
+Checked 110 Lean theorems: none uses an axiom beyond propext, Classical.choice and Quot.sound.
 ```
 
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see [LICENSE](../LICENSE).

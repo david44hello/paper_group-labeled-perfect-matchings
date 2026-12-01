@@ -106,7 +106,12 @@
     "GroupMatching.ex_psl2",
     "GroupMatching.ex_psl33",
     "GroupMatching.sec_6_two_sections",
-    "GroupMatching.sec_6_s4_surjective"
+    "GroupMatching.sec_6_s4_surjective",
+    "GroupMatching.thm_1_2_order_24_complements",
+    "GroupMatching.thm_1_2_order_24_kernel",
+    "GroupMatching.thm_1_2_order_24_third",
+    "GroupMatching.sec_1_programs",
+    "GroupMatching.rem_1_7_theta"
   ],
   "definition_names": [],
   "permitted_axioms": [

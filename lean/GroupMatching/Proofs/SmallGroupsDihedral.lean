@@ -26,7 +26,7 @@ theorem ex_dihedral_odd_proved (p a : ℕ) (hp : p.Prime) (hodd : Odd p) :
     exact (Nat.not_odd_iff_even.mpr even_two) hodd
   exact ⟨(IsPGroup.of_card hR).toSylow hnd, hn, (show commutator _ ≤ R from Normal.quotient_commutative_iff_commutator_le.mp hq)⟩
 
-private theorem outside_of_commutator_order_six {G : Type} [Group G]
+theorem outside_of_commutator_order_six {G : Type} [Group G]
     (x y : G) (hc : orderOf ⁅x, y⁆ = 6) : OutsideAllCp G := by
   rintro p hp ⟨S, _, hs⟩
   have hm : ⁅x, y⁆ ∈ (S : Subgroup G) := hs (commutator_mem_commutator (mem_top x) (mem_top y))

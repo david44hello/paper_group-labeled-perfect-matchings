@@ -30,7 +30,8 @@ cycles or theta graphs, not always of the printed length. For each algorithm, th
 identity the algorithm computes, with the number of terms (except the surface identity of Galluccio
 and Loebl and the program on tree decompositions, which are not formalized). The group-theoretic facts (the three classes, the
 unique prime, the two active primes, subquotients, the sections used in hardness) are proved as
-stated.
+stated. On disjoint unions of even cycles the model is that of programs over the group, in both
+directions (`sec_1_programs`).
 
 ## What is taken as given
 
@@ -43,16 +44,14 @@ statement).
 - Planarity, genus, treewidth and outerplanarity: statements are about the constructed graphs.
 - Suzuki groups: Lean's library does not have them.
 
-Four rows of `CLAIM_MAP.tsv` are `not proved yet`: the step of Proposition 5.3(b) through a minimal
-simple subquotient and the five families of minimal simple groups (Lean takes the sections that step
-leads to from Frobenius's theorem instead); which complements give `D_24` and `Dic_6` in Theorem
-1.2, with their actions not faithful (that both groups lie in the family is proved); that the
-decision problem on 2-regular outerplanar graphs is the satisfiability of programs over the group
-(Introduction, Discussion); and the compilation into theta graphs in Remark 1.7 of the expanded
-version.
+Two rows of `CLAIM_MAP.tsv` are `not proved yet`:
 
-The folder covers the focused version. The further results of the expanded version are not
-formalized.
+- the step of Proposition 5.3(b) through a minimal simple subquotient and the five families of minimal
+  simple groups (Lean takes the sections that step leads to from Frobenius's theorem instead);
+- the step of Section 5.1 that moves forced path edges into an even cycle by subdividing one edge.
+
+The folder covers the focused version. Of the further results of the expanded version only the
+compilation into theta graphs of Remark 1.7 is formalized.
 
 ## Where a Lean proof takes another route
 
@@ -68,5 +67,7 @@ Boolean variables.
   `leanchecker`, `leanchecker-paranoid`, `lean4lean`, `nanoda`, `con-leche` and `con-ron` check an
   export of every safe declaration.
 - `lake comparator`, standard and `--paranoid`, on the statements in `comparator/`.
+- `lake comparator`, standard, once more with nanoda 0.4.32 as external checker (how:
+  [comparator/README.md](../comparator/README.md)).
 
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see [LICENSE](../LICENSE).

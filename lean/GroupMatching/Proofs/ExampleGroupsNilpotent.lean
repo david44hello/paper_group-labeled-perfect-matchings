@@ -18,7 +18,7 @@ private def quaternionSign (n : ℕ) : QuaternionGroup n → SignTwo
   | .a _ => 1
   | .xa _ => Multiplicative.ofAdd 1
 
-private lemma abelian_kernel {G : Type} [Group G] (f : G →* SignTwo)
+lemma abelian_kernel {G : Type} [Group G] (f : G →* Multiplicative (ZMod 2))
     (hc : ∀ a b : G, f a = 1 → f b = 1 → a*b = b*a) :
     ∃ N : Subgroup G, N.Normal ∧ Group.IsNilpotent N ∧ commutator G ≤ N := by
   have : IsMulCommutative f.ker := ⟨⟨fun a b => Subtype.ext (hc _ _ a.2 b.2)⟩⟩

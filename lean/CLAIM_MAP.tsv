@@ -85,7 +85,11 @@ o10-append	Theorem 1.3(c)	an extra copy of O_10 multiplies the count by 3	PROVED
 s6-s4	Section 6	five bits cover S_4	PROVED	GroupMatching.sec_6_s4_surjective	NONE	-
 in-radical	Introduction	F_p[G]/rad commutative exactly for C_p	PROVED	GroupMatching.sec_1_cp_radical	NONE	-
 t12-order24	Theorem 1.2	D_24 and Dic_6: Class III and in the family	PROVED	GroupMatching.ex_order_24_class_III GroupMatching.ex_order_24_family	NONE	-
-t12-complements	Theorem 1.2	D_24 is a semidirect product of Z_3 by D_8, Dic_6 of Z_3 by Q_8, the actions not faithful	not proved yet	NONE	NONE	membership in the family is proved (row t12-order24)
+t12-complements	Theorem 1.2	D_24 is a semidirect product of Z_3 by D_8, Dic_6 of Z_3 by Q_8, the actions not faithful	PROVED	GroupMatching.thm_1_2_order_24_complements	NONE	-
+t12-order24-kernel	Theorem 1.2	in D_24 = Z_3 : D_8 the kernel of the action is Z_4	PROVED	GroupMatching.thm_1_2_order_24_kernel	NONE	-
+t12-order24-third	Theorem 1.2	(Z_6 x Z_2) : Z_2 = Z_3 : D_8 with kernel Z_2^2: Class III, nilpotent-by-abelian, in the family, a third group	PROVED	GroupMatching.thm_1_2_order_24_third	NONE	-
+s51-subdivide	Section 5.1	forced path edges move into an even cycle by subdividing one edge	not proved yet	NONE	NONE	the decomposition into forced edges and cycles is proved (row s51-degree)
+disc-s3mod2	Discussion	S_3 mod 2 is parity-P-hard, so S_3 mod 5 is the smallest case left open	not formalized: no computational complexity in Lean's library	NONE	NONE	-
 t11-minorder	Theorem 1.1	smallest Class III order is 24	PROVED	GroupMatching.ex_min_order_class_III	NONE	-
 s6-sections	Section 6	S_4 and S_3 x A_4 have sections at 2 and at 3	PROVED	GroupMatching.sec_6_two_sections	NONE	-
 s6-eth	Section 6	lower bound under the Exponential Time Hypothesis	not formalized: no computational complexity in Lean's library	NONE	NONE	-
@@ -95,7 +99,7 @@ l51-queries	Lemma 5.1	a constant number of non-adaptive queries	not formalized: 
 p53a-hard	Proposition 5.3(a)	#P hardness	not formalized: no computational complexity in Lean's library	NONE	NONE	the counting identities are proved (rows p53-u0 to p53-parity)
 p53b-hard	Proposition 5.3(b)	Mod_l P hardness for non-solvable groups	not formalized: no computational complexity in Lean's library	NONE	NONE	the sections are proved (rows p53b-odd, p53b-even)
 disc-genus-nc	Discussion	with a polygonal embedding the genus bounds improve to NC	not formalized: no computational complexity in Lean's library	NONE	NONE	rests on a theorem of Kulkarni, Mahajan and Varadarajan
-disc-decision	Introduction, Discussion	on 2-regular outerplanar graphs the decision problem is program satisfiability	not proved yet	NONE	NONE	each direction has its identity (rows s1-cycles, l32c); no one theorem states the two models agree
+disc-decision	Introduction, Discussion	on 2-regular outerplanar graphs the decision problem is program satisfiability	PROVED	GroupMatching.sec_1_programs	NONE	equal counts both ways, for disjoint unions of even cycles (a graph with an odd cycle has no perfect matching, not stated in Lean); outerplanarity and running time not formalized
 disc-problem1	Discussion	deterministic polynomial time in the abelian-quotient case	not formalized: no computational complexity in Lean's library	NONE	NONE	cites Theorem 1.6 of the expanded version, which is not formalized
-x-r17-theta	Remark 1.7 (expanded version)	list satisfiability compiles into theta graphs	not proved yet	NONE	NONE	the printed paths are two edges longer than those of the compiled theorem (row l32c)
+x-r17-theta	Remark 1.7 (expanded version)	list satisfiability compiles into theta graphs	PROVED	GroupMatching.rem_1_7_theta	NONE	planarity, series-parallel and treewidth not formalized
 x-r17-time	Remark 1.7 (expanded version)	deterministic NC^3 decision in the abelian-quotient case	not formalized: no computational complexity in Lean's library	NONE	NONE	rests on Theorem 1.6 of the expanded version, which is not formalized

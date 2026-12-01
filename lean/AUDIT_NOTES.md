@@ -4,11 +4,12 @@ Author: Dave Goel
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 
 Text checked: "Exact and Modular Counting Dichotomies for Group-Labeled Perfect Matchings",
-focused version 2.01 (TeX MD5 66aa2a34d2cb6be6f26b281b51c56d25). The claim-by-claim list is
+focused version 2.51 (TeX MD5 227d79e10dd0c8a8ac07c5bf1b5c8155). The claim-by-claim list is
 [CLAIM_MAP.tsv](CLAIM_MAP.tsv).
 
 The expanded version has further results (its Theorems 1.4 to 1.6, Remark 1.7 and the sections that
-prove them). This folder does not formalize them; the claim map has two rows for Remark 1.7.
+prove them). Of these the folder formalizes only the compilation into theta graphs of Remark 1.7
+(`rem_1_7_theta`); the claim map has one more row for that remark, on running time.
 
 ## What is taken as given
 
@@ -46,11 +47,3 @@ prove them). This folder does not formalize them; the claim map has two rows for
 - Suzuki groups: Lean's library does not have them.
 - The step of Proposition 5.3(b) through a minimal simple subquotient and the five families is not
   proved in Lean, which takes the sections it leads to from Frobenius's theorem instead (above).
-- Theorem 1.2: that the complement of `Z_3` is `D_8` in `D_24` and `Q_8` in `Dic_6`, and that these
-  actions are not faithful, is not proved; that both groups lie in the theorem's family is.
-- Introduction and Discussion: that the decision problem on 2-regular outerplanar graphs is the
-  satisfiability of programs over the group is not proved as one theorem. Each direction has its
-  identity (`sec_1_cycle_matchings`, `lem_3_2_c_theta`).
-- Remark 1.7 of the expanded version: the compilation of list satisfiability into theta graphs is
-  not proved. Its paths are two edges longer than those in Lean's compiled theorem
-  (`lem_3_2_c_theta`).
