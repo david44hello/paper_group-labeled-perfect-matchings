@@ -94,13 +94,13 @@ review:
   reviewers:
   - Google Gemini
   notes: >-
-    Independent verification matched all compared declarations against both posted v2.53 Zenodo
+    The independent reviewer matched all 10 compared declarations against both posted v2.53 Zenodo
     PDFs (Focused 10.5281/zenodo.24727175 MD5 cd7409d6ec194842b17dfa1b0b3f34e1, Expanded
     10.5281/zenodo.24727050 MD5 60b4894358b9e5bade6f000b8316be07), cold-built the Lean 4.35.0
-    module-mode library (110/110 declarations), verified the 110-target paper comparator and the
+    module-mode library (110/110 declarations), ran the axiom and sorry audit, and ran the
     10-target Palomar registry comparator (standard, nanoda 0.4.32, 6-kernel paranoid, and negative
-    changed-definition control), and verified whole-library kernel replay on the underlying v2.51
-    tree.
+    changed-definition control). The 110-target paper comparator (6-kernel paranoid) ran during
+    packaging on the byte-identical Lean tree; the reviewer checked its input hashes and log record.
 alignment:
   namespace: GroupMatching
   statements:
