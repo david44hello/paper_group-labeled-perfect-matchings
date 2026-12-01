@@ -1,0 +1,101 @@
+claim_id	paper_ref	plain_name	status	lean_decl	cited_hypotheses	notes
+s1-cycles	Section 1	each even cycle is a two-way switch	PROVED	GroupMatching.sec_1_cycle_matchings	NONE	-
+df-semidirect	Section 1.1	C_p as semidirect products	PROVED	GroupMatching.sec_1_cp_semidirect	NONE	-
+df-abelian	Section 1.1	abelian groups lie in C_p	PROVED	GroupMatching.sec_1_abelian_mem_cp	NONE	-
+df-pgroups	Section 1.1	p-groups lie in C_p	PROVED	GroupMatching.sec_1_pgroup_mem_cp	NONE	-
+df-s3	Section 1.1, Table 1	S_3 in C_3	PROVED	GroupMatching.ex_s3	NONE	-
+df-a4	Section 1.1, Table 1	A_4 in C_2	PROVED	GroupMatching.ex_a4	NONE	-
+df-sl23	Section 1.1, Table 1	SL(2,3) in C_2	PROVED	GroupMatching.ex_sl23	NONE	-
+df-dihedral	Section 1.1	D_{2p^a} in C_p	PROVED	GroupMatching.ex_dihedral_odd	NONE	-
+df-d8q8	Section 1.1, Table 1	D_8 and Q_8 in Q_4	PROVED	GroupMatching.ex_d8_q8	NONE	-
+df-heisenberg	Section 1.1, Table 1	H_3(F_p) in C_p, not in Q_4	PROVED	GroupMatching.ex_heisenberg GroupMatching.ex_heisenberg_not_q4	NONE	-
+df-unique	Section 1.1	one prime for a non-abelian group	PROVED	GroupMatching.sec_1_unique_prime	NONE	-
+df-q4exp	Section 1.1	derived group of exponent 2 in Q_4	PROVED	GroupMatching.sec_1_q4_commutators	NONE	-
+df-extraspecial	Section 1.1	extraspecial and central products in Q_4	PROVED	GroupMatching.ex_extraspecial GroupMatching.ex_extraspecial_witness GroupMatching.ex_central_products	NONE	-
+t11-classes	Theorem 1.1	exactly one of three classes	PROVED	GroupMatching.thm_1_1_three_classes	NONE	-
+t11-I-time	Theorem 1.1(I)	NC^2 and P bounds	not formalized: no computational complexity in Lean's library	NONE	NONE	-
+t11-IIa-time	Theorem 1.1(II)(a)	NC^2 and P bounds	not formalized: no computational complexity in Lean's library	NONE	NONE	-
+t11-IIb-hard	Theorem 1.1(II)(b)	Mod_l P hardness, query counts	not formalized: no computational complexity in Lean's library	NONE	NONE	-
+t11-III-hard	Theorem 1.1(III)	hardness for every modulus	not formalized: no computational complexity in Lean's library	NONE	NONE	-
+t11-iff	Theorem 1.1	the conditional if-and-only-if	not formalized: no computational complexity in Lean's library	NONE	NONE	-
+tb-class3	Section 1, Table 1	S_4, S_3xA_4, Q_8xS_3 in Class III	PROVED	GroupMatching.ex_class_III	NONE	-
+tb-nonsolvable	Table 1	non-solvable groups in Class III	PROVED	GroupMatching.ex_nonsolvable	NONE	-
+tb-order72	Theorem 1.2, Table 1	the two order-72 groups; Q_8, D_8 in GL(2,3); smallest faithful	PROVED	GroupMatching.ex_q8_d8_gl23 GroupMatching.ex_order_72 GroupMatching.ex_order_72_smallest GroupMatching.ex_order_72_faithful_iff	NONE	-
+tb-nilbyab	Table 1	D_24, Dic_6, Q_8xS_3 nilpotent-by-abelian	PROVED	GroupMatching.ex_nilpotent_by_abelian	NONE	-
+tb-fitting	Table 1	Fitting length 3 of S_4	PROVED	GroupMatching.ex_fitting_s4	NONE	-
+tb-psl	Table 1, Figure 4	PSL(2,r) with r >= 4 and PSL(3,3) are not solvable, Class III	PROVED	GroupMatching.ex_psl2 GroupMatching.ex_psl33	NONE	-
+tb-suzuki	Table 1, Figure 4	the Suzuki groups are not solvable	not formalized: Lean's library has no Suzuki groups	NONE	NONE	-
+fig4-nesting	Figure 4	nested classes, each inclusion strict	PROVED	GroupMatching.fig_4_q4_mem_c2 GroupMatching.fig_4_cp_nilpotent_by_abelian GroupMatching.fig_4_strict	NONE	-
+s21-order	Section 2.1	abelian products ignore the order	PROVED	GroupMatching.sec_2_1_abelian_product	NONE	-
+s21-characters	Section 2.1	character formula	PROVED	GroupMatching.sec_2_1_characters	NONE	-
+s2-pfaffian	Sections 2.1, 2.2	Pfaffian equals the signed matching sum	PROVED GIVEN a Pfaffian orientation	GroupMatching.sec_2_pfaffian GroupMatching.sec_2_pfaffian_witness	a Pfaffian orientation	-
+l21	Lemma 2.1	Galois-ring expansion of the indicator	PROVED	GroupMatching.lem_2_1	NONE	-
+l21-aug	Lemma 2.1 (proof)	augmentation ideal is nilpotent	PROVED	GroupMatching.sec_2_augmentation_nilpotent GroupMatching.sec_2_augmentation_index	NONE	-
+t11a-sum	Section 2.2	count as a sum of Hafnians	PROVED	GroupMatching.thm_1_1_IIa_formula GroupMatching.thm_1_1_IIa_hafnian	NONE	-
+s2-gl	Section 2.2	Galluccio-Loebl identity on surfaces	not formalized: no planarity, genus or treewidth in Lean's library	NONE	NONE	a result of others, used
+s2-lift	Section 2.2	recovering the value modulo 2^e	PROVED	GroupMatching.sec_2_genus_lift	NONE	-
+s2-treewidth	Section 2	parallel dynamic programme on bounded treewidth	not formalized: no planarity, genus or treewidth in Lean's library	NONE	NONE	-
+l31-circuit	Lemma 3.1	circuits to positive 1-in-3 clauses	PROVED	GroupMatching.lem_3_1_clauses_distinct GroupMatching.lem_3_1_parsimonious	NONE	-
+l31-is	Lemma 3.1	independent sets modulo l	PROVED	GroupMatching.lem_3_1_independent_sets	NONE	-
+l32a	Lemma 3.2(a)	fan-cycle matchings	PROVED	GroupMatching.lem_3_2_a GroupMatching.lem_3_2_a_bipartite	NONE	outerplanarity not formalized
+l32b	Lemma 3.2(b)	theta graph matchings	PROVED	GroupMatching.lem_3_2_b GroupMatching.lem_3_2_b_bipartite	NONE	planarity and series-parallel not formalized
+l32c	Lemma 3.2(c)	word compilation	PROVED	GroupMatching.lem_3_2_c GroupMatching.lem_3_2_c_theta GroupMatching.lem_3_2_c_bipartite	NONE	treewidth not formalized
+l32-classes	Lemma 3.2(a)-(c), Theorem 1.3(c)	the gadgets and the built graphs are planar, outerplanar, of treewidth at most 2	not formalized: no planarity, genus or treewidth in Lean's library	NONE	NONE	-
+s32-split	Section 3.2	the nilpotent case reduces to the p-part	PROVED	GroupMatching.sec_3_2_nilpotent_case	NONE	-
+IIA-elements	Subcase II-A	elements and functional exist	PROVED	GroupMatching.subcase_II_A_elements_two GroupMatching.subcase_II_A_elements_odd	NONE	-
+IIA-conj	Subcase II-A	conjugate word identity	PROVED	GroupMatching.subcase_II_A_conjugates	NONE	-
+IIA-is	Subcase II-A, p=2	independent-set identity	PROVED	GroupMatching.subcase_II_A_two_independent	NONE	-
+IIA-comm	Subcase II-A, p odd	commutator word identity	PROVED	GroupMatching.subcase_II_A_commutators	NONE	-
+IIB-pair	Subcase II-B	a central commutator of order p	PROVED	GroupMatching.subcase_II_B_commutator	NONE	-
+IIB-id	Subcase II-B	gadget identities modulo l	PROVED	GroupMatching.subcase_II_B_odd GroupMatching.subcase_II_B_two GroupMatching.subcase_II_B_odd_graph	NONE	-
+l33	Lemma 3.3	two active primes	PROVED	GroupMatching.lem_3_3 GroupMatching.thm_1_1_III_not_pgroup	NONE	-
+t11-III-prime	Theorem 1.1(III)	an active prime other than l	PROVED	GroupMatching.thm_1_1_III_active_prime	NONE	-
+t12-class	Theorem 1.2	when the semidirect product is in Class III	PROVED	GroupMatching.thm_1_2_class_III	NONE	-
+t12-hard	Theorem 1.2(a)	Mod_p P hardness	not formalized: no computational complexity in Lean's library	NONE	NONE	-
+s4-squares	Section 4	squares are central	PROVED	GroupMatching.sec_4_squares_central	NONE	-
+t12b	Theorem 1.2(b)	the formula modulo p	PROVED	GroupMatching.thm_1_2_b_formula	NONE	-
+s4-normal	Section 4, step 2	normal form of prefix products	PROVED	GroupMatching.sec_4_normal_form	NONE	-
+s4-gauss	Section 4, step 3	quadratic Gauss sum over F_2	PROVED	GroupMatching.sec_4_dickson	NONE	-
+t12b-time	Theorem 1.2(b)	running time	not formalized: no computational complexity in Lean's library	NONE	NONE	the number of terms of the sum is proved (row t12b)
+l51	Lemma 5.1	subquotient closure	PROVED	GroupMatching.lem_5_1	NONE	-
+s51-degree	Section 5.1	degree 2 reduces to disjoint even cycles	PROVED	GroupMatching.sec_5_1_degree_two	NONE	-
+l52	Lemma 5.2	three elimination identities	PROVED	GroupMatching.lem_5_2_case_odd GroupMatching.lem_5_2_case_edge GroupMatching.lem_5_2_case_linear	NONE	-
+l52-bits	Lemma 5.2 (proof)	the sums are at most 2^k in absolute value	PROVED	GroupMatching.lem_5_2_bound	NONE	-
+l52-time	Lemma 5.2	operation count	not formalized: no computational complexity in Lean's library	NONE	NONE	the three elimination identities are proved (row l52)
+t13a	Theorem 1.3(a)	the formula for Q_4	PROVED	GroupMatching.thm_1_3_a_formula	NONE	-
+t13a-abelian	Theorem 1.3(a)	the count-vector program for abelian labels	PROVED	GroupMatching.thm_1_3_a_abelian_program	NONE	-
+t13a-time	Theorem 1.3(a)	operation counts	not formalized: no computational complexity in Lean's library	NONE	NONE	the formulas and the abelian program are proved (rows t13a, t13a-abelian)
+t13-hard	Theorem 1.3	NC^2, #P and Mod_l P clauses	not formalized: no computational complexity in Lean's library	NONE	NONE	-
+p53-section	Proposition 5.3 (proof)	non-nilpotent groups have a section	PROVED	GroupMatching.prop_5_3_section	NONE	route: Frobenius's theorem in place of Schmidt's
+p53-u0	Proposition 5.3	u0 and the ten letters	PROVED	GroupMatching.prop_5_3_u0 GroupMatching.prop_5_3_block GroupMatching.prop_5_3_characters	NONE	-
+p53-two	Proposition 5.3, p=2	independent-set identity	PROVED	GroupMatching.prop_5_3_two	NONE	-
+p53-exact	Proposition 5.3, p odd	interpolation identity	PROVED	GroupMatching.prop_5_3_odd_exact GroupMatching.prop_5_3_points	NONE	-
+p53-parity	Proposition 5.3, p odd	parity identity	PROVED	GroupMatching.prop_5_3_parity	NONE	-
+p53b-odd	Proposition 5.3(b)	odd section in a non-solvable group	PROVED	GroupMatching.prop_5_3_odd_section	NONE	route: Frobenius's theorem in place of Thompson's classification
+p53b-even	Proposition 5.3(b)	section at 2 in a non-solvable group	PROVED GIVEN Feit-Thompson theorem	GroupMatching.prop_5_3_even_section	Feit-Thompson theorem	route: Frobenius and Feit-Thompson
+p53b-families	Proposition 5.3(b)	minimal simple subquotient and the five families	not proved yet	NONE	NONE	Lean takes the sections from Frobenius's theorem instead (rows p53-section, p53b-odd, p53b-even)
+t13b-size	Theorem 1.3(b)	linear size, union of cycles	PROVED	GroupMatching.lem_3_2_c_size GroupMatching.lem_3_2_c_two_regular	NONE	-
+walls	Theorem 1.3(a)	the three cases are exhaustive	PROVED	GroupMatching.thm_1_3_walls_exhaustive	NONE	-
+wall1	Theorem 1.3(a) Case 1	Ising identity, distinct points	PROVED	GroupMatching.wall_one GroupMatching.prop_5_3_points	NONE	-
+wall2	Theorem 1.3(a) Case 2	Ising identity, character, distinct points	PROVED	GroupMatching.wall_two GroupMatching.wall_two_points GroupMatching.wall_two_character	NONE	-
+wall3	Theorem 1.3(a) Case 3	independent-set identity	PROVED	GroupMatching.wall_three	NONE	-
+o10	Theorem 1.3(c)	O_10 and its matchings	PROVED	GroupMatching.thm_1_3_c_o10 GroupMatching.thm_1_3_c_o10_bipartite	NONE	outerplanarity not formalized
+o10-ising	Theorem 1.3(c)	Ising identity, on the printed graph	PROVED	GroupMatching.thm_1_3_c_ising GroupMatching.thm_1_3_c_graph	NONE	-
+o10-append	Theorem 1.3(c)	an extra copy of O_10 multiplies the count by 3	PROVED	GroupMatching.thm_1_3_c_append_o10	NONE	-
+s6-s4	Section 6	five bits cover S_4	PROVED	GroupMatching.sec_6_s4_surjective	NONE	-
+in-radical	Introduction	F_p[G]/rad commutative exactly for C_p	PROVED	GroupMatching.sec_1_cp_radical	NONE	-
+t12-order24	Theorem 1.2	D_24 and Dic_6: Class III and in the family	PROVED	GroupMatching.ex_order_24_class_III GroupMatching.ex_order_24_family	NONE	-
+t12-complements	Theorem 1.2	D_24 is a semidirect product of Z_3 by D_8, Dic_6 of Z_3 by Q_8, the actions not faithful	not proved yet	NONE	NONE	membership in the family is proved (row t12-order24)
+t11-minorder	Theorem 1.1	smallest Class III order is 24	PROVED	GroupMatching.ex_min_order_class_III	NONE	-
+s6-sections	Section 6	S_4 and S_3 x A_4 have sections at 2 and at 3	PROVED	GroupMatching.sec_6_two_sections	NONE	-
+s6-eth	Section 6	lower bound under the Exponential Time Hypothesis	not formalized: no computational complexity in Lean's library	NONE	NONE	-
+l31-complete	Lemma 3.1	Mod_l P completeness of the two source problems	not formalized: no computational complexity in Lean's library	NONE	NONE	the counting identities are proved (rows l31-circuit, l31-is)
+l32c-time	Lemma 3.2(c)	compilation in polynomial time	not formalized: no computational complexity in Lean's library	NONE	NONE	the identity is proved (row l32c)
+l51-queries	Lemma 5.1	a constant number of non-adaptive queries	not formalized: no computational complexity in Lean's library	NONE	NONE	the counting identity is proved (row l51)
+p53a-hard	Proposition 5.3(a)	#P hardness	not formalized: no computational complexity in Lean's library	NONE	NONE	the counting identities are proved (rows p53-u0 to p53-parity)
+p53b-hard	Proposition 5.3(b)	Mod_l P hardness for non-solvable groups	not formalized: no computational complexity in Lean's library	NONE	NONE	the sections are proved (rows p53b-odd, p53b-even)
+disc-genus-nc	Discussion	with a polygonal embedding the genus bounds improve to NC	not formalized: no computational complexity in Lean's library	NONE	NONE	rests on a theorem of Kulkarni, Mahajan and Varadarajan
+disc-decision	Introduction, Discussion	on 2-regular outerplanar graphs the decision problem is program satisfiability	not proved yet	NONE	NONE	each direction has its identity (rows s1-cycles, l32c); no one theorem states the two models agree
+disc-problem1	Discussion	deterministic polynomial time in the abelian-quotient case	not formalized: no computational complexity in Lean's library	NONE	NONE	cites Theorem 1.6 of the expanded version, which is not formalized
+x-r17-theta	Remark 1.7 (expanded version)	list satisfiability compiles into theta graphs	not proved yet	NONE	NONE	the printed paths are two edges longer than those of the compiled theorem (row l32c)
+x-r17-time	Remark 1.7 (expanded version)	deterministic NC^3 decision in the abelian-quotient case	not formalized: no computational complexity in Lean's library	NONE	NONE	rests on Theorem 1.6 of the expanded version, which is not formalized
