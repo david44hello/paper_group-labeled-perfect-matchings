@@ -1,0 +1,47 @@
+\begin{figure}[htbp]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[font=\footnotesize]
+
+\fill[ruledNow!14, draw=ruledNow!80!black, thick, rounded corners=7pt] (0.0, 0.0) rectangle (15.2, 8.70);
+\fill[ruledBefore!30, draw=ruledNow!65!black, semithick, rounded corners=6pt] (0.24, 0.22) rectangle (14.96, 7.25);
+\fill[priorK!35, draw=blue!65!black, dashed, semithick, rounded corners=5pt] (0.48, 0.44) rectangle (14.72, 5.80);
+\fill[holdsK!22, draw=holdsK!60!black, thick, rounded corners=5pt] (0.72, 0.66) rectangle (14.48, 4.35);
+\fill[holdsK!45, draw=holdsK!75!black, thick, rounded corners=4pt] (0.96, 0.88) rectangle (14.24, 2.95);
+\fill[holdsK!80, draw=black, thick, rounded corners=3pt] (1.20, 1.10) rectangle (14.00, 1.98);
+
+\node[anchor=west, align=left, text=ruledNow!80!black] at (0.30, 7.98) {%
+  \textbf{All finite groups} (non-solvable: $A_5, \mathrm{PSL}(2,7), \mathrm{Sz}(8), \mathrm{PSL}(3,3)$)\\[-1pt]
+  $\#\mathsf{P}$- \& $\mathsf{Mod}_\ell\mathsf{P}$-hard $\forall\text{ prime }\ell \ge 2$ on $\Delta = 2$ (\cite{Barrington1989}; linear-size Thm.~\ref{thm:outerplanar-exact}(b))%
+};
+
+\node[anchor=west, align=left, text=black!85] at (0.54, 6.53) {%
+  \textbf{Finite solvable groups} ($S_4$, faithful $\mathbb{Z}_3^2\!\rtimes\!Q_8$, $\mathbb{Z}_3^2\!\rtimes\!D_8$)\\[-1pt]
+  Class~III: no tractable modulus on tw-$2$; order-$72$ $\mathrm{mod}\, 3 \in \mathsf{P}$ on $\Delta = 2$ (Thm.~\ref{thm:order72})%
+};
+
+\node[anchor=west, align=left, text=blue!75!black] at (0.78, 5.08) {%
+  \textbf{Nilpotent-by-abelian} (equiv.\ tier~\cite{FoldvariHorvath2020}, \cite[Thm.~1.6(b)]{GoelExpanded}; $S_3\!\times\!A_4$ hard all $q$ on $\Delta{=}2$)\\[-1pt]
+  Class~III on tw-$2$; $\mathrm{mod}\, 3 \in \mathsf{P}$ on $\Delta{=}2$ for $D_{24}, \mathrm{Dic}_6, (\mathbb{Z}_6\!\times\!\mathbb{Z}_2)\!\rtimes\!\mathbb{Z}_2$ (Thm.~\ref{thm:order72})%
+};
+
+\node[anchor=west, align=left, text=holdsK!45!black] at (1.02, 3.65) {%
+  \textbf{$\bigcup_p \mathcal{C}_p$ (Class~I $\cup$ II)} ($S_3, A_4, H_3(\mathbb{F}_p)\; p\!\ge\!3$)\\[-1pt]
+  Class~II: $\mathrm{mod}\, p^e \in \mathsf{NC}^2$ (pl./tw-$c$), $\mathsf{P}$ (gen.); $\ell\!\mid\!q$ ($\ell\!\neq\!p$) hard on tw-$2$ (Thm.~\ref{thm:mod-trichotomy})%
+};
+
+\node[anchor=west, align=left, text=holdsK!35!black] at (1.26, 2.46) {%
+  \textbf{$\mathrm{Ab} \cup \mathcal{Q}_4$} ($Q_8, D_8, 2_\pm^{1+2m}$) --- exact count $\in \mathsf{P}$ on $\Delta = 2$ ($\mathbb{Z}_4$-Gauss),\\[-1pt]
+  non-abelian ones $\#\mathsf{P}$-hard on $\Delta = 3$ via $10$-vertex $O_{10}$ (Thm.~\ref{thm:outerplanar-exact})%
+};
+
+\node[anchor=west, align=left, text=black] at (1.44, 1.54) {%
+  \textbf{Class I: $\mathrm{Ab}$} ($\mathbb{Z}_m, \mathbb{Z}_2^r, \dots$) --- exact count \& all moduli $q \ge 2$\\[-1pt]
+  in $\mathsf{NC}^2$ (planar/tw-$c$), $\mathsf{P}$ (genus) (Thm.~\ref{thm:mod-trichotomy}(I))%
+};
+
+\end{tikzpicture}%
+}
+\caption{Algebraic hierarchy of finite groups $\Gamma$ and their perfect-matching counting regimes. Every inclusion is strict; Theorems~\ref{thm:mod-trichotomy} and~\ref{thm:outerplanar-exact} classify planar, bounded-treewidth ($c \ge 2$), and $O(\log n)$-genus modular counting and outerplanar bipartite exact counting ($\Delta = 2, 3$), while Theorem~\ref{thm:order72} separates $\Delta = 2$ from tw-$2$ modular counting in Class~III starting at order~$24$ ($D_{24}$, $\mathrm{Dic}_6$, and $(\mathbb{Z}_6 \times \mathbb{Z}_2) \rtimes \mathbb{Z}_2$) and reaching faithful actions at order~$72$ (whereas $S_3 \times A_4$ is hard for every modulus $q \ge 2$ already on $\Delta = 2$). The dashed blue nilpotent-by-abelian boundary marks the deterministic matching-equivalence tier~\cite[Theorem~1.6(b)]{GoelExpanded}---polynomial equivalence for split extensions is due to~\cite{FoldvariHorvath2020}---not a separate counting regime; for program and equation decision boundaries see~\cite{IKKW2022,IdziakEtAl2024}.}
+\label{fig:group-universe}
+\end{figure}

@@ -1,0 +1,108 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[font=\scriptsize]
+  \begin{scope}[shift={(0,0)}]
+    \node[font=\footnotesize\bfseries, anchor=west] at (0.0, 6.02) {(a) Planar Mimicking Rank Hierarchy: Before vs.\ After (Every Field $\F$)};
+
+    \fill[unknownK, rounded corners=2pt] (0, 3.92) rectangle (15.4, 5.74);
+    \draw[black!45, rounded corners=2pt] (0, 3.92) rectangle (15.4, 5.74);
+    \fill[priorK, rounded corners=2pt] (0.08, 4.00) rectangle (7.42, 5.66);
+    \draw[blue!45!black, rounded corners=2pt] (0.08, 4.00) rectangle (7.42, 5.66);
+    \node[align=center, font=\tiny, text width=7.10cm] at (3.75, 4.83) {\textbf{Before (known theory):}\\[2pt]All-field $\mathcal{S}_k(\F)$ characterization for all $k$~\cite{Valiant2002,Kuo2004,CaiGorenstein2014}; complex secants \mbox{$r_6^{\mathrm{gen}}(\C)=2$}, \mbox{$r_7^{\mathrm{gen}}(\C)=4$}~\cite{Manivel2009,Angelini2011}; complex single-state fermionic Gaussian rank \& tensor-power bounds~\cite{CudbyStrelchuk2024,WeiWuLiuLiu2026,ReardonSmith2026}};
+    \node[align=center, font=\tiny, text=black!80, text width=7.65cm] at (11.41, 4.83) {\textbf{Proved here (all-field planar mimicking framework):}\\[2pt]Worst-case all-field planar mimicking ranks $r_k(\F)$ (arbitrary char.), coordinate ranks $r_k^{\mathrm{coord}}(\F)$, bipartite/directed ranks $r_{2m}^{\mathrm{bip}}(\F)$, and all-field worst-case $\Omega(2^k/k^2)$ lower bounds};
+
+    \fill[white, rounded corners=2pt] (0, 0.0) rectangle (15.4, 3.72);
+    \draw[black!60, rounded corners=2pt] (0, 0.0) rectangle (15.4, 3.72);
+
+    \fill[holdsK!30, rounded corners=1.5pt] (0.06, 3.18) rectangle (15.34, 3.66);
+    \node[font=\tiny\bfseries, anchor=west] at (0.18, 3.42) {Boundary $k$};
+    \node[font=\tiny\bfseries] at (3.25, 3.42) {$4$};
+    \node[font=\tiny\bfseries] at (4.70, 3.42) {$5$};
+    \node[font=\tiny\bfseries] at (6.25, 3.42) {$6$};
+    \node[font=\tiny\bfseries] at (7.80, 3.42) {$7$};
+    \node[font=\tiny\bfseries] at (9.40, 3.42) {$8$};
+    \node[font=\tiny\bfseries] at (11.00, 3.42) {$9$};
+    \node[font=\tiny\bfseries] at (12.68, 3.42) {$10$};
+    \node[font=\tiny\bfseries] at (14.42, 3.42) {$11$};
+
+    \draw[black!20] (0.06, 2.40) -- (15.34, 2.40);
+    \node[font=\tiny\bfseries, anchor=west] at (0.18, 2.79) {General $r_k(\F)$};
+    \node[fill=holdsK!25, rounded corners=1.5pt, inner sep=2.2pt, font=\tiny\bfseries] at (3.25, 2.79) {$= 2$};
+    \node[fill=holdsK!25, rounded corners=1.5pt, inner sep=2.2pt, font=\tiny\bfseries] at (4.70, 2.79) {$= 2$};
+    \node[fill=holdsK!25, rounded corners=1.5pt, inner sep=2.2pt, font=\tiny\bfseries] at (6.25, 2.79) {$= 3$};
+    \node[fill=priorK!85, rounded corners=1.5pt, inner sep=2.2pt, font=\tiny\bfseries] at (7.80, 2.79) {$[4,6]$};
+    \node[fill=priorK!85, rounded corners=1.5pt, inner sep=2.2pt, font=\tiny] at (9.40, 2.79) {$[5,12]$};
+    \node[fill=priorK!85, rounded corners=1.5pt, inner sep=2.2pt, font=\tiny] at (11.00, 2.79) {$[7,24]$};
+    \node[fill=priorK!85, rounded corners=1.5pt, inner sep=2.2pt, font=\tiny] at (12.68, 2.79) {$[12,48]$};
+    \node[fill=priorK!85, rounded corners=1.5pt, inner sep=2.2pt, font=\tiny] at (14.42, 2.79) {$[19,96]$};
+
+    \draw[black!20] (0.06, 1.62) -- (15.34, 1.62);
+    \node[font=\tiny\bfseries, anchor=west] at (0.18, 2.01) {Coord.\ $r_k^{\mathrm{coord}}$};
+    \node[fill=holdsK!25, rounded corners=1.5pt, inner sep=2.2pt, font=\tiny\bfseries] at (3.25, 2.01) {$= 2$};
+    \node[fill=holdsK!25, rounded corners=1.5pt, inner sep=2.2pt, font=\tiny\bfseries] at (4.70, 2.01) {$= 4$};
+    \node[fill=holdsK!25, rounded corners=1.5pt, inner sep=2.2pt, font=\tiny\bfseries] at (6.25, 2.01) {$= 7$};
+    \node[fill=holdsK!25, rounded corners=1.5pt, inner sep=2.2pt, font=\tiny\bfseries] at (7.80, 2.01) {$= 12$};
+    \node[fill=holdsK!25, rounded corners=1.5pt, inner sep=2.2pt, font=\tiny\bfseries] at (9.40, 2.01) {$= 16$};
+    \node[fill=holdsK!25, rounded corners=1.5pt, inner sep=2.2pt, font=\tiny\bfseries] at (11.00, 2.01) {$= 32$};
+    \node[fill=priorK!85, rounded corners=1.5pt, inner sep=2.2pt, font=\tiny] at (12.68, 2.01) {$[57,62]$};
+    \node[fill=priorK!85, rounded corners=1.5pt, inner sep=2.2pt, font=\tiny] at (14.42, 2.01) {$[102,120]$};
+
+    \draw[black!20] (0.06, 0.84) -- (15.34, 0.84);
+    \node[font=\tiny\bfseries, anchor=west] at (0.18, 1.23) {Bip.\ $r_{2m}^{\mathrm{bip}}(\F)$};
+    \node[fill=holdsK!25, rounded corners=1.5pt, inner sep=2.2pt, font=\tiny\bfseries] at (3.25, 1.23) {$= 2$};
+    \node[font=\tiny, text=black!45] at (4.70, 1.23) {---};
+    \node[fill=holdsK!25, rounded corners=1.5pt, inner sep=2.2pt, font=\tiny\bfseries] at (6.25, 1.23) {$= 3$};
+    \node[font=\tiny, text=black!45] at (7.80, 1.23) {---};
+    \node[fill=priorK!85, rounded corners=1.5pt, inner sep=2.2pt, font=\tiny] at (9.40, 1.23) {$[5,14]$};
+    \node[font=\tiny, text=black!45] at (11.00, 1.23) {---};
+    \node[fill=priorK!85, rounded corners=1.5pt, inner sep=2.2pt, font=\tiny] at (12.68, 1.23) {$\ge 10$};
+    \node[font=\tiny, text=black!45] at (14.42, 1.23) {---};
+
+    \node[font=\tiny\bfseries, anchor=west] at (0.18, 0.43) {Bip.\ $r_{2m}^{\mathrm{bip,coord}}$};
+    \node[fill=holdsK!25, rounded corners=1.5pt, inner sep=2.0pt, font=\tiny\bfseries] at (3.25, 0.43) {$= 2 = C_2$};
+    \node[font=\tiny, text=black!45] at (4.70, 0.43) {---};
+    \node[fill=holdsK!25, rounded corners=1.5pt, inner sep=2.0pt, font=\tiny\bfseries] at (6.25, 0.43) {$= 6 = C_3{+}1$};
+    \node[font=\tiny, text=black!45] at (7.80, 0.43) {---};
+    \node[fill=holdsK!25, rounded corners=1.5pt, inner sep=2.0pt, font=\tiny\bfseries] at (9.40, 0.43) {$= 14 = C_4$};
+    \node[font=\tiny, text=black!45] at (11.00, 0.43) {---};
+    \node[fill=priorK!85, rounded corners=1.5pt, inner sep=2.0pt, font=\tiny] at (12.68, 0.43) {$\ge 42 = C_5$};
+    \node[font=\tiny, text=black!45] at (14.42, 0.43) {---};
+  \end{scope}
+
+  \begin{scope}[shift={(0,-6.45)}]
+    \node[font=\footnotesize\bfseries, anchor=west] at (0.0, 5.80) {(b) Topological Bipartite Grassmannian Phase Diagram ($\operatorname{char}\F = 2$ vs.\ $\operatorname{char}\F \neq 2$)};
+
+    \fill[ruledBefore!55, rounded corners=3pt] (0.0, 0.0) rectangle (7.45, 5.45);
+    \draw[ruledNow, thick, rounded corners=3pt] (0.0, 0.0) rectangle (7.45, 5.45);
+    \node[font=\scriptsize\bfseries, text=ruledNow!90!black] at (3.72, 5.08) {Characteristic $2$ ($\perm = \det$): Complete Rigidity};
+
+    \node[draw=ruledNow, fill=white, rounded corners=2pt, text width=6.65cm, align=center, inner sep=5pt, font=\tiny] at (3.72, 3.52) {
+      $\mathcal{S}_{2m}^{\mathrm{bip}}(\F) = \mathcal{S}_{2m}^{\mathrm{bip},c\text{-cr}}(\F) = \mathcal{S}_{2m}^{\mathrm{bip},g}(\F) = \mathcal{S}_{2m}^{\mathrm{bip},1\text{-pl}}(\F) = \widehat{\Gr}(m,2m)(\F)$\\[5pt]
+      Every finite bipartite graph (arbitrary genus, crossings,\\or even $K_{N,N}$) collapses into the Pl\"ucker cone.
+    };
+    \node[draw=ruledNow, fill=ruledNow!15, rounded corners=2pt, text width=6.65cm, align=center, inner sep=5pt, font=\tiny\bfseries] at (3.72, 1.25) {
+      Exponential lower bound holds unconditionally:\\[4pt]
+      $r_{2m}^{\mathrm{bip},1\text{-pl}}(\F) = r_{2m}^{\mathrm{bip},g}(\F) = r_{2m}^{\mathrm{bip}}(\F) \ge \left\lceil \dfrac{\binom{2m}{m}}{m^2+1} \right\rceil = \Omega\!\left(\dfrac{4^m}{m^{5/2}}\right)$
+    };
+
+    \fill[holdsK!14, rounded corners=3pt] (7.95, 0.0) rectangle (15.4, 5.45);
+    \draw[holdsK!60!black, thick, rounded corners=3pt] (7.95, 0.0) rectangle (15.4, 5.45);
+    \node[font=\scriptsize\bfseries, text=holdsK!50!black] at (11.68, 5.08) {Characteristic $\neq 2$: Topological Phase Cliff};
+
+    \node[draw=holdsK!60!black, fill=holdsK!28, rounded corners=2pt, text width=6.65cm, align=center, inner sep=4.5pt, font=\tiny] at (11.68, 4.08) {
+      \textbf{$1$-Planar Complete Collapse ($\forall m \ge 2$):} $\;\; r_{2m}^{\mathrm{bip},1\text{-pl}}(\F) = \mathbf{1}$\\[2pt]
+      One bipartite $1$-planar multiplexer realizes every $v \in \F^{\binom{2m}{m}}$.
+    };
+    \node[draw=blue!55!black, fill=priorK!75, rounded corners=2pt, text width=6.65cm, align=center, inner sep=4.5pt, font=\tiny] at (11.68, 2.55) {
+      \textbf{Torus $K_{3,3}$ Collapse ($m=2, g=1$):} $\;\; r_4^{\mathrm{bip},g=1}(\F) = \mathbf{1} < 2 = r_4^{\mathrm{bip}}(\F)$\\[2pt]
+      Hexagonal-torus $K_{3,3}$ faces $F_1, F_3$ realize both cyclic bipartitions.
+    };
+    \node[draw=black!65, fill=white, rounded corners=2pt, text width=6.65cm, align=center, inner sep=4.5pt, font=\tiny] at (11.68, 0.96) {
+      \textbf{$c$-Crossing \& Genus-$g$ Exponential Barriers:}\\[2pt]
+      $r_{2m}^{\mathrm{bip},c\text{-cr}}(\F) \ge \left\lceil \dfrac{r_{2m}^{\mathrm{bip}}(\F)}{2^c} \right\rceil, \qquad r_{2m}^{\mathrm{bip},g}(\F) \ge \left\lceil \dfrac{r_{2m}^{\mathrm{bip}}(\F)}{4^g} \right\rceil$
+    };
+  \end{scope}
+\end{tikzpicture}
+\caption{Exact planar mimicking rank hierarchy and topological bipartite Grassmannian phase diagram (Theorem~\ref{thm:mimicking-ranks}). A \emph{planar mimicking rank} is the smallest number of planar gadgets whose boundary perfect-matching signatures sum to an arbitrary target vector on $k$ boundary vertices. Panel~(a) contrasts prior knowledge (all-field planar matchgate characterization of $\mathcal{S}_k(\F)$ for all $k$~\cite{Valiant2002,Kuo2004,CaiGorenstein2014}, complex secant dimensions $r_6^{\mathrm{gen}}(\C) = 2$, $r_7^{\mathrm{gen}}(\C) = 4$~\cite{Manivel2009,Angelini2011}, and complex fermionic Gaussian rank bounds~\cite{CudbyStrelchuk2024,WeiWuLiuLiu2026,ReardonSmith2026}) against the all-field planar mimicking laws proved in Section~\ref{sec:mimicking} (green cells: exact values; blue cells: proved bounds). Panel~(b) shows the sharp characteristic-$2$ rigidity vs.\ characteristic-$\neq 2$ ``phase cliff'' (abrupt drop to rank~$1$): the \emph{Pl\"ucker cone} $\widehat{\Gr}(m, 2m)(\F)$ is the set of balanced bipartite planar signatures, and the \emph{$1$-planar multiplexer} is a single bipartite graph with at most one crossing per edge that selects among weighted branches to realize any target signature.}
+\label{fig:mimicking-ranks}
+\end{figure}

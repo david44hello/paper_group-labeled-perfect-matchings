@@ -1,0 +1,61 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  vL/.style={circle, fill=black, draw=black, inner sep=1.5pt},
+  vR/.style={circle, fill=white, draw=black, thick, inner sep=1.5pt},
+  base/.style={thin, black!35},
+  mzero/.style={very thick, black!80},
+  mone/.style={very thick, blue!75!black},
+  moneshared/.style={very thick, blue!45!white, dashed},
+  mtwo/.style={very thick, holdsK!65!black},
+  font=\scriptsize
+]
+
+\newcommand{\drawOtenBase}[1]{
+  \foreach \k in {1,3,5,7,9} {
+    \pgfmathsetmacro{\ang}{90 - 36*(\k-1)}
+    \node[vL] (#1v\k) at (\ang:1.42) {};
+    \node[font=\tiny] at (\ang:1.74) {$v_{\k}$};
+  }
+  \foreach \k in {2,4,6,8,10} {
+    \pgfmathsetmacro{\ang}{90 - 36*(\k-1)}
+    \node[vR] (#1v\k) at (\ang:1.42) {};
+    \node[font=\tiny] at (\ang:1.74) {$v_{\k}$};
+  }
+  \draw[base] (#1v1)--(#1v2)--(#1v3)--(#1v4)--(#1v5)--(#1v6)--(#1v7)--(#1v8)--(#1v9)--(#1v10)--(#1v1);
+  \draw[base] (#1v1)--(#1v4);
+}
+
+\begin{scope}[shift={(0,0)}]
+  \node[font=\footnotesize\bfseries] at (0, 2.15) {$M_0$ (weight $1$)};
+  \drawOtenBase{a}
+  \draw[mzero] (av1)--(av2) (av3)--(av4) (av5)--(av6) (av7)--(av8) (av9)--(av10);
+  \node[align=center, font=\tiny] at (0, -2.12) {Cycle matching $0$\\(uses no $M_1$-exclusive edge)};
+\end{scope}
+
+\begin{scope}[shift={(4.9,0)}]
+  \node[font=\footnotesize\bfseries, text=blue!75!black] at (0, 2.15) {$M_1$ (weight $z^{x_u + x_v}$)};
+  \drawOtenBase{b}
+  \draw[moneshared] (bv2)--(bv3);
+  \draw[mone] (bv4)--(bv5);
+  \draw[mone] (bv6)--(bv7);
+  \draw[mone] (bv8)--(bv9);
+  \draw[mone] (bv10)--(bv1);
+  \node[font=\tiny, text=blue!75!black] at (-36:1.05) {$a$};
+  \node[font=\tiny, text=blue!75!black] at (-108:1.02) {$a^{-1}$};
+  \node[font=\tiny, text=blue!75!black] at (180:1.05) {$a$};
+  \node[font=\tiny, text=blue!75!black] at (108:1.00) {$a^{-1}$};
+  \node[align=center, font=\tiny] at (0, -2.12) {\textcolor{blue!75!black}{\textbf{4 solid blue edges exclusive to $M_1$}}\\($\{v_2,v_3\}$ dashed is shared with $M_2$)};
+\end{scope}
+
+\begin{scope}[shift={(9.8,0)}]
+  \node[font=\footnotesize\bfseries, text=holdsK!60!black] at (0, 2.15) {$M_2$ (weight $1$)};
+  \drawOtenBase{c}
+  \draw[mtwo] (cv1)--(cv4) (cv2)--(cv3) (cv5)--(cv6) (cv7)--(cv8) (cv9)--(cv10);
+  \node[align=center, font=\tiny] at (0, -2.12) {Chord matching\\(uses no $M_1$-exclusive edge)};
+\end{scope}
+
+\end{tikzpicture}
+\caption{The $10$-vertex outerplanar bipartite max-degree-$3$ gadget $O_{10} = C_{10} + \{v_1, v_4\}$ driving the $\Delta = 2$ vs.\ $\Delta = 3$ exact counting transition (Theorem~\ref{thm:outerplanar-exact}(c)). It has exactly three perfect matchings $M_0, M_1, M_2$, and the four bold blue edges $\{v_4,v_5\}, \{v_6,v_7\}, \{v_8,v_9\}, \{v_{10},v_1\}$ belong exclusively to $M_1$. Labeling them $(a, a^{-1}, a, a^{-1})$ interleaved with $(b^{x_u}, b^{-x_u})$ and $(b^{x_v}, b^{-x_v})$ turns each copy into a ferromagnetic Ising factor (agreement-favoring spin weight) $2 + (-1)^{x_u + x_v} \in \{1, 3\}$, yielding $\#\mathsf{P}$-hardness for every non-abelian group in $\mathcal{Q}_4$ at $\Delta = 3$.}
+\label{fig:o10-cliff}
+\end{figure}
