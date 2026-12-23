@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-23 16:24:10 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `56bf89e5f67db5a62756838c3aa3373e9852047110d941c9a23f04e305b6378e`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-23 16:24:08 UTC** (signed by DigiCert, serial `0x11A722BEBD10A5D79D8ABF48A07944A7`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-23 16:24 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981332 at 2026-12-23 18:01:27 UTC** (block hash `0000000000000000000002a5beb1e48824d5019623462edd12c3b82c582758c0`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `56bf89e5f67db5a62756838c3aa3373e9852047110d941c9a23f04e305b6378e`) at **`2026-12-23 16:24:08 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `Goel_exact_and_modular_counting_dichotomies_group_labeled_perfect_matchings_v4.pdf.tsr` certifies `Goel_exact_and_modular_counting_dichotomies_group_labeled_perfect_matchings_v4.pdf` (SHA-256 `7679027505e731990af28ac2c695f99bafae00ac18f845ddf5eb1fae239d1e80`) at **`2026-12-23 16:24:08 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `56bf89e5f67db5a62756838c3aa3373e9852047110d941c9a23f04e305b6378e`) — **Pending Bitcoin confirmation — submitted 2026-12-23 16:24 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `Goel_exact_and_modular_counting_dichotomies_group_labeled_perfect_matchings_v4.pdf.ots` certifies `Goel_exact_and_modular_counting_dichotomies_group_labeled_perfect_matchings_v4.pdf` (SHA-256 `7679027505e731990af28ac2c695f99bafae00ac18f845ddf5eb1fae239d1e80`) — **Pending Bitcoin confirmation — submitted 2026-12-23 16:24 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `56bf89e5f67db5a62756838c3aa3373e9852047110d941c9a23f04e305b6378e`) — **Confirmed in Bitcoin block #981332 at `2026-12-23 18:01:27 UTC`** (block `0000000000000000000002a5beb1e48824d5019623462edd12c3b82c582758c0`).
+- **OpenTimestamps (`.ots`):** `Goel_exact_and_modular_counting_dichotomies_group_labeled_perfect_matchings_v4.pdf.ots` certifies `Goel_exact_and_modular_counting_dichotomies_group_labeled_perfect_matchings_v4.pdf` (SHA-256 `7679027505e731990af28ac2c695f99bafae00ac18f845ddf5eb1fae239d1e80`) — **Confirmed in Bitcoin block #981332 at `2026-12-23 18:01:27 UTC`** (block `0000000000000000000002a5beb1e48824d5019623462edd12c3b82c582758c0`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25574070
