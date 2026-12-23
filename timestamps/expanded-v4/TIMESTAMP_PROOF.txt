@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-23 16:24:18 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: ce8f78fc27ddb4b6d9f3c518aaf40b2a36435430550ed3e3f3d0473ef513efc3
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-23 16:24:16 UTC (signed by DigiCert, serial 0x0A6530887AA9681BCC09402DF1FD5A51; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-23 16:24 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981332 at 2026-12-23 18:01:27 UTC (block hash 0000000000000000000002a5beb1e48824d5019623462edd12c3b82c582758c0; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 ce8f78fc27ddb4b6d9f3c518aaf40b2a36435430550ed3e3f3d0473ef513efc3) at 2026-12-23 16:24:16 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): Goel_exact_and_modular_counting_dichotomies_group_labeled_perfect_matchings_expanded_v4.pdf.tsr certifies Goel_exact_and_modular_counting_dichotomies_group_labeled_perfect_matchings_expanded_v4.pdf (SHA-256 14c649f8b6207db8eface8a7d6cbd290a192dfc77fdac95d6bf0b2b15764c3d7) at 2026-12-23 16:24:16 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 ce8f78fc27ddb4b6d9f3c518aaf40b2a36435430550ed3e3f3d0473ef513efc3) — Pending Bitcoin confirmation — submitted 2026-12-23 16:24 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): Goel_exact_and_modular_counting_dichotomies_group_labeled_perfect_matchings_expanded_v4.pdf.ots certifies Goel_exact_and_modular_counting_dichotomies_group_labeled_perfect_matchings_expanded_v4.pdf (SHA-256 14c649f8b6207db8eface8a7d6cbd290a192dfc77fdac95d6bf0b2b15764c3d7) — Pending Bitcoin confirmation — submitted 2026-12-23 16:24 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 ce8f78fc27ddb4b6d9f3c518aaf40b2a36435430550ed3e3f3d0473ef513efc3) — Confirmed in Bitcoin block #981332 at 2026-12-23 18:01:27 UTC (block 0000000000000000000002a5beb1e48824d5019623462edd12c3b82c582758c0).
+- OpenTimestamps (.ots): Goel_exact_and_modular_counting_dichotomies_group_labeled_perfect_matchings_expanded_v4.pdf.ots certifies Goel_exact_and_modular_counting_dichotomies_group_labeled_perfect_matchings_expanded_v4.pdf (SHA-256 14c649f8b6207db8eface8a7d6cbd290a192dfc77fdac95d6bf0b2b15764c3d7) — Confirmed in Bitcoin block #981332 at 2026-12-23 18:01:27 UTC (block 0000000000000000000002a5beb1e48824d5019623462edd12c3b82c582758c0).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------
